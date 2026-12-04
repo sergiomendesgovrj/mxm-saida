@@ -520,6 +520,7 @@ details.ev .plus{width:26px;height:26px}
 .stage .gn-t.ok{background:#e7f3e9;color:#2e6b3a}.stage .gn-t.av{background:#f0ece4;color:#7a6a50}
 @media (max-width:900px){.stage .gns{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.stage .gns{grid-template-columns:1fr}}
+.callout{background:#fff6e8;border-left:4px solid #C8632B;border-radius:8px;padding:12px 14px;margin:12px 0;font-size:.95rem}
 .stage .pv2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .stage .pv2 td,.stage .pv2 th{padding:5px 8px;font-size:.8rem}
 @media (max-width:700px){.stage .pv2{grid-template-columns:1fr}}
@@ -590,12 +591,73 @@ details.ev .plus{width:26px;height:26px}
 <div class="view" id="reunioes" hidden>
 <div class="meet-bar"><div class="meet-in">
   <span class="meet-lab">Reunião</span>
-  <button type="button" class="meet-btn" data-meet="m0312" aria-pressed="true">03/12/2026 · 4º ponto de controle</button>
+  <button type="button" class="meet-btn" data-meet="p0412" aria-pressed="true">04/12/2026 · Pauta com a Keycorp</button>
+  <button type="button" class="meet-btn" data-meet="m0312" aria-pressed="false">03/12/2026 · 4º ponto de controle</button>
   <button type="button" class="meet-btn" data-meet="m2611" aria-pressed="false">26/11/2026 · 3º ponto de controle</button>
   <button type="button" class="meet-btn" data-meet="m1911" aria-pressed="false">19/11/2026 · 2º ponto de controle</button>
   <button type="button" class="meet-btn" data-meet="m1211" aria-pressed="false">12/11/2026 · 1ª reunião</button>
 </div></div>
-<div class="meeting" id="m0312">
+<div class="meeting" id="p0412">
+<div class="wrap">
+<header>
+  <span class="eyebrow">IDG · Comitê de Transição do ERP</span>
+  <h1>Pauta com a Keycorp · 04/12/2026</h1>
+  <p class="lede">Dois pontos novos levados pela Diretoria Executiva: o tratamento das despesas de competência 2026 pagas em 2027 e a capacitação prática de Compras antes da operação assistida.</p>
+  <div class="meta"><span>Reunião de 04/12/2026, 14h30</span><span>Com Leandro Paschoal (Keycorp)</span><span>Registro do resultado após a reunião</span></div>
+</header>
+<div class="toolbar">
+  <p>Toque no <strong>+</strong> para abrir cada ponto.</p>
+  <button type="button" class="toggleAll" data-scope="p0412" aria-pressed="false">Abrir tudo</button>
+</div>
+<div class="sections">
+<details class="sec" id="p04-cultsp">
+  <summary><span class="num">01</span><span class="st"><h2>Requisições de 2026 com pagamento em 2027</h2><small>Pedido da Diretoria de Gestão da CULTSP PRO</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body">
+<p><strong>O que foi pedido:</strong> que as requisições de despesas realizadas em dezembro, com pagamento em janeiro, sejam abertas ainda em 2026, para comprometer o orçamento na competência 2026.</p>
+<ul>
+<li><strong>Por quê:</strong> a prestação de contas da CULTSP PRO segue o regime de competência. Uma nota fiscal pode ser paga em 2027 como conta a pagar de 2026, desde que tenha lastro no sistema.</li>
+<li><strong>Origem das despesas:</strong> metas realizadas em dezembro que ainda não estavam definidas no corte das requisições, como cursos e palestras extras pedidos pela Secretaria.</li>
+<li><strong>Compras concordou:</strong> o arranjo ajuda a priorizar as notas até 15/12 e a processar as ações de dezembro sem regularizações em janeiro.</li>
+<li><strong>Pergunta sem resposta:</strong> como será processado o contas a pagar da competência 2026? Pelo MXM (entrada de nota e autorização de pagamento) ou por um processo próprio de exceção no Protheus?</li>
+<li><strong>Risco apontado:</strong> se a requisição só puder entrar em 04/01, a composição orçamentária de 2027 e a prestação de contas ficam prejudicadas.</li>
+</ul>
+<div class="callout"><b>Ponto de atenção:</b> em 03/12, o comitê definiu que a nota de 2026 fica no MXM e que a requisição com nota só em 2027 é cancelada no MXM e aberta no Protheus. O caso da CULTSP PRO é uma despesa de competência 2026 com nota em 2027: pela data da nota, iria para o Protheus; pela competência, deveria ficar em 2026.</div>
+<h3>Perguntas para a Keycorp</h3>
+<ol>
+<li>O critério da virada é a data da nota ou a competência da despesa?</li>
+<li>Despesa de competência 2026 com nota em janeiro: entra no MXM ou no Protheus? Se for no Protheus, existe orçamento de 2026 para comprometer?</li>
+<li>Até que data as requisições de 2026 podem ser abertas no MXM? A data de corte será definida em 10/12.</li>
+<li>Em janeiro, o MXM continua aceitando entrada de nota e autorização de pagamento da competência 2026?</li>
+<li>Quem comunica a regra à CULTSP PRO e aos demais equipamentos, e quando?</li>
+</ol></div>
+</details>
+<details class="sec" id="p04-compras">
+  <summary><span class="num">02</span><span class="st"><h2>Capacitação prática de Compras</h2><small>A equipe assistiu ao treinamento, mas ainda não sabe operar</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body">
+<p><strong>O que foi relatado:</strong> a Gerência de Compras informou que a equipe viu a apresentação do sistema, mas ainda não sabe usar a ferramenta no dia a dia. A operação assistida começa em 09/12.</p>
+<ul>
+<li><strong>Participação no treinamento:</strong> o módulo de Compras teve dois encontros (04 e 05/11), com 95% de presença dos convocados. A lacuna não é de presença, e sim de prática.</li>
+<li><strong>Tempo:</strong> passou um mês entre o treinamento e o início da operação.</li>
+<li><strong>Andamento:</strong> a simulação de ponta a ponta de Compras com casos reais estava prevista para 03/12, à tarde.</li>
+</ul>
+<h3>Perguntas e propostas para a Keycorp</h3>
+<ol>
+<li>A simulação de 03/12 aconteceu? Qual foi o resultado?</li>
+<li>É possível fazer uma bancada prática com a equipe de Compras, na base de homologação, antes de 09/12?</li>
+<li>Os manuais e roteiros por perfil já foram entregues à equipe de Compras?</li>
+<li>Na primeira semana de operação assistida, haverá plantão da Keycorp com Compras?</li>
+<li>As demais áreas estão na mesma situação? Vale uma checagem rápida com cada gerência antes de 09/12.</li>
+</ol></div>
+</details>
+<details class="sec" id="p04-outros">
+  <summary><span class="num">03</span><span class="st"><h2>Outros pontos já acompanhados no site</h2><small>Para revisar na mesma conversa</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li>Compras e TAF com previsão vencida em 01/12: qual a nova data?</li><li>Arquivo AFD do ponto e data da terceira capacitação de Gestão de Pessoal.</li><li>Data de corte do MXM, a definir no comitê de 10/12.</li><li>Reunião técnica presencial com a MXM em 10/12: forma, formato e prazo da entrega dos dados.</li><li>Tópicos da apresentação à diretoria de 14/12.</li></ul></div>
+</details>
+</div>
+<footer>Pauta preparada a partir de mensagem da Diretoria de Gestão da CULTSP PRO e de relato da Gerência de Compras, em 04/12/2026.</footer>
+</div>
+</div>
+<div class="meeting" id="m0312" hidden>
 <div class="wrap">
 <header>
   <span class="eyebrow">IDG · Comitê de Transição do ERP</span>
