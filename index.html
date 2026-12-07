@@ -554,6 +554,90 @@ details.ev .plus{width:26px;height:26px}
 .stage .pv2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .stage .pv2 td,.stage .pv2 th{padding:5px 8px;font-size:.8rem}
 @media (max-width:700px){.stage .pv2{grid-template-columns:1fr}}
+.mxm-note{margin:0;padding:10px 14px;border-left:4px solid #d99a2b;background:rgba(217,154,43,.12);border-radius:8px;font-size:.88rem}
+
+.tv .lpx>summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:4px;position:relative;padding-right:30px}
+.tv .lpx>summary::-webkit-details-marker{display:none}
+.tv .lpx .plus{position:absolute;top:0;right:0;width:22px;height:22px}
+.tv .lpx ul{margin:10px 0 0;padding-left:18px;font-size:.86rem;display:flex;flex-direction:column;gap:5px}
+.tv .lpx li.sub{list-style:none;margin-left:6px}
+
+.tv .tv-tbl{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.tv .tv-tbl table{width:100%;border-collapse:collapse;font-size:.9rem}
+.tv .tv-tbl th{text-align:left;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:10px 14px;border-bottom:1px solid var(--line);background:rgba(127,127,127,.12)}
+.tv .tv-tbl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tv .tv-tbl td small{display:block;color:var(--muted);font-size:.8rem}
+.tv .tv-tbl .n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tv .tv-tbl tr.sub td{background:rgba(11,110,110,.16)}
+.tv .tv-cl{display:flex;flex-direction:column;gap:8px}
+.tv .tv-cl .ev::before{display:none}
+.tv .tv-b{padding:0 16px 14px 16px!important}.tv .tv-b p{margin:0;font-size:.92rem}
+.tv .lic-pend{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tv .lp{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;border-left:5px solid #d99a2b}
+.tv .lp span{font-size:.86rem;color:var(--muted)}
+.tv .br{grid-template-columns:130px 1fr auto}
+@media (max-width:700px){.tv .lic-pend{grid-template-columns:1fr}.tv .br{grid-template-columns:96px 1fr auto}}
+
+.tv .cs-list{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.tv .cs-c{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.tv .cs-c>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:14px 16px}
+.tv .cs-c>summary::-webkit-details-marker{display:none}
+.tv .cs-h{flex:1;display:flex;flex-direction:column;gap:2px}
+.tv .cs-h b{font-size:1.02rem}.tv .cs-h small{color:var(--muted);font-size:.84rem}
+.tv .cs-v{text-align:right;display:flex;flex-direction:column}
+.tv .cs-v b{font-variant-numeric:tabular-nums;font-size:1rem}.tv .cs-v small{color:var(--muted);font-size:.78rem}
+.tv .cs-b{padding:0 16px 14px}.tv .cs-b ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px;font-size:.92rem}
+.tv .cs-st{align-self:flex-start;font-size:.7rem;font-weight:700;border-radius:999px;padding:2px 9px;margin-bottom:3px}
+.tv .st-ok{background:#d6ecd9;color:#235b2e}.tv .st-end{background:#e4e6ea;color:#4a5560}
+.tv .st-ev{background:#fbe8c8;color:#8a5a00}.tv .st-fut{background:#e6e4f6;color:#4b3f9a}
+@media (max-width:700px){.tv .cs-tot td,.tv .cs-tot th{padding:8px 8px;font-size:.8rem}.tv .cs-tot td small{display:none}.tv .cs-c>summary{flex-wrap:wrap}.tv .cs-v{text-align:left;order:3;width:100%}}
+
+.tv .tv-grp{display:flex;flex-direction:column;gap:8px}
+.tv .tv-gt{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.tv .tv-big{border-top:2px solid var(--ink);padding-top:4px}
+.tv .tv-big>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 0}
+.tv .tv-big>summary::-webkit-details-marker{display:none}
+.tv .tv-bt{flex:1;font-family:var(--font-display);font-size:1.5rem;font-weight:600}
+.tv .tv-bb{display:flex;flex-direction:column;gap:10px}
+.tv .tv-bb .tv-sec+.tv-sec{margin-top:0}
+
+.tv .tv-sec{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.tv .tv-sec+.tv-sec{margin-top:-14px}
+.tv .tv-sec>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px 18px}
+.tv .tv-sec>summary::-webkit-details-marker{display:none}
+.tv .tv-st{flex:1;font-family:var(--font-display);font-size:1.15rem;font-weight:600}
+.tv .tv-sb{padding:0 18px 18px}
+.tv .tv-sb .charts .chart{background:var(--bg)}
+
+.tv .tv-5{grid-template-columns:repeat(5,1fr);align-items:start}
+.tv .tv-6{grid-template-columns:repeat(6,1fr)}
+.tv .tv-6 .fact b{font-size:1.02rem}
+.tv .fx{position:relative}
+.tv .fx>summary{list-style:none;cursor:pointer;display:block;padding-right:26px}
+.tv .fx>summary::-webkit-details-marker{display:none}
+.tv .fx-t{display:flex;flex-direction:column;gap:2px}
+.tv .fx-t b{color:var(--ink);white-space:nowrap}
+.tv .fx .plus{position:absolute;top:12px;right:10px;width:22px;height:22px}
+.tv .fx-b{margin:10px 0 0;padding-left:16px;font-size:.8rem;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.tv .fx-b b{color:var(--ink);font-size:inherit!important}
+.tv .fx-pay{border-color:#1f7a3a;background:#1f7a3a}
+.tv .fx-pay .fx-t b,.tv .fx-pay .fx-t span,.tv .fx-pay .fx-b,.tv .fx-pay .fx-b b{color:#fff!important}
+.tv .fx-pay .plus{border-color:#fff;color:#fff;background:transparent}
+.tv .fx-proj,.tv .fx-mxm{border-style:dashed;border-color:rgba(200,50,50,.7);background:rgba(200,50,50,.08)}
+.tv .fx-proj .fx-t b{color:#c0392b}
+.tv .fx-proj .plus{border-color:#c0392b;color:#c0392b}
+.tv .fx-mxm{border-style:dashed;border-color:rgba(200,50,50,.7);background:rgba(200,50,50,.08)}
+.tv .fx-mxm .fx-t b{color:#c0392b}
+.tv .fx-mxm .plus{border-color:#c0392b;color:#c0392b}
+@media (max-width:1000px){.tv .tv-5{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.tv .tv-5{grid-template-columns:1fr 1fr}.tv .fx[open]{grid-column:1/-1}.tv .tv-5 .fact .fx-t b,.tv .tv-5 .fact>b{font-size:.95rem!important}.tv .fx>summary{padding-right:22px}.tv .fx .plus{right:8px}.tv .tv-5 .fx-b b{font-size:inherit!important}}
+
+.tv .tv-pay .fact.tot{background:#0b6e6e;border-color:#0b6e6e}.tv .tv-pay .fact.tot b,.tv .tv-pay .fact.tot span{color:#fff}
+.tv .tv-proj .fact{border-style:dashed}
+.tv .tv-proj .facts{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.tv .tv-proj .fact.tot{background:rgba(11,110,110,.16);border-style:solid;border-color:rgba(11,110,110,.5)}
+.tv .tv-last{border-top:2px solid var(--ink);padding-top:16px;display:flex;flex-direction:column;gap:12px}
+.tv .tv-last h2{margin:0}
 
 .lic .lic-h2{font-size:1.3rem;margin:34px 0 12px}
 .lic-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
@@ -604,10 +688,10 @@ details.ev .plus{width:26px;height:26px}
 .ct .tn.l1>summary{background:#0b6e6e;color:#fff;font-weight:700}
 .ct .tn.l1>summary .tn-dates,.ct .tn.l1>summary .tn-meta,.ct .tn.l1>summary .tn-pct{color:#e6f2f1}
 .ct .tn.l1>summary .plus{background:#fff;color:#0b6e6e;border-color:#fff}
-.ct .tn.l2>summary{background:#dcecea}
-.ct .tn.l3>summary{background:#f1f6f5}
-.ct .tn-leaf{background:#fff}
-.ct .tn-head{background:#e9eef0;color:#3c4a54}
+.ct .tn.l2>summary{background:rgba(11,110,110,.16)}
+.ct .tn.l3>summary{background:rgba(11,110,110,.07)}
+.ct .tn-leaf{background:var(--surface)}
+.ct .tn-head{background:rgba(127,127,127,.12);color:var(--muted)}
 .ct .tn.l1>summary .pb{background:rgba(255,255,255,.28)}
 .ct .tn.l1>summary .pb-mid{background:#fff}
 .stage .tlh-w{font-size:.72rem;text-transform:lowercase;letter-spacing:.04em;color:inherit;opacity:.75;margin-bottom:-4px}
@@ -636,6 +720,7 @@ details.ev .plus{width:26px;height:26px}
   <button type="button" class="tab" role="tab" id="tab-reunioes" aria-controls="reunioes" aria-selected="false">Reuniões</button>
   <button type="button" class="tab" role="tab" id="tab-cronograma" aria-controls="cronograma" aria-selected="false">Cronograma</button>
   <button type="button" class="tab" role="tab" id="tab-contrato" aria-controls="contrato" aria-selected="false">Contrato MXM</button>
+  <button type="button" class="tab" role="tab" id="tab-totvs" aria-controls="totvs" aria-selected="false">Contrato TOTVS</button>
   <button type="button" class="tab" role="tab" id="tab-licencas" aria-controls="licencas" aria-selected="false">Licenças IDG</button>
 </div></nav>
 <div class="view" id="apresentacao">
@@ -1344,6 +1429,7 @@ sc.querySelectorAll('[data-rk]').forEach(function(el){el.hidden=!(f==='all'||el.
     <div class="fact"><b>70 + 101 + 1</b><span>Full, Lite e integração (172 no total)</span></div>
     <div class="fact"><b>8</b><span>termos aditivos desde 2021</span></div>
   </div>
+  <p class="mxm-note"><b>Valor vigente: 8º aditivo.</b> O 9º aditivo, ainda em assinatura, passa o MXM para <b>R$ 48.275,95 por mês</b> (75 Full, 102 Lite e 1 integração). É esse valor que a aba Licenças IDG usa, porque a medição da TI já foi feita com ele.</p>
   <div class="charts">
     <div class="chart"><h2>Licenças contratadas</h2>
       <div class="legend"><span><i class="sw sb-f"></i>Full</span><span><i class="sw sb-l"></i>Lite</span><span><i class="sw sb-i"></i>Integração</span></div>
@@ -1365,21 +1451,86 @@ sc.querySelectorAll('[data-rk]').forEach(function(el){el.hidden=!(f==='all'||el.
   <p class="map-foot">Fonte: contrato nº 2021-07, proposta comercial de 2021, termos aditivos 2 a 8 e contrato de consultoria nº 2026.014, na pasta compartilhada do Drive. O 1º termo aditivo não estava na pasta.</p>
 </section>
 </div>
+<div class="view" id="totvs" hidden>
+<section class="ct tv" aria-label="Contrato TOTVS">
+  <div class="map-head">
+    <span class="eyebrow">IDG · TOTVS · Proposta AAQDR3 e 1º termo aditivo</span>
+    <h1>Contrato com a TOTVS (Protheus)</h1>
+    <p class="lede">Valores, prazos e cláusulas da assinatura do Protheus na modalidade Intera, assinada em 22/05/2026, e os contratos de implantação, consultoria e serviços ligados a ela.</p>
+  </div>
+  <div class="tv-grp"><span class="tv-gt">Licenças</span>
+  <div class="facts tv-5 tv-6"><div class="fact"><b>R$ 32.817,56</b><span>mensalidade TOTVS, desde 14/09/2026</span></div><div class="fact"><b>R$ 128.601,28</b><span>adesão TOTVS, em 24 parcelas até mai/2028</span></div><div class="fact"><b>R$ 39.152,75</b><span>desembolso mensal TOTVS de fev/2027 a mai/2028</span></div><details class="fact fx fx-pay"><summary><span class="fx-t"><b>R$ 159.213,60</b><span>pago em 2026</span></span><span class="plus" aria-hidden="true"></span></summary><ul class="fx-b"><li>Licenças Protheus contratadas: Backoffice completo com usuários <b>ilimitados</b> (compras, financeiro, fiscal, contabilidade etc.) e RH folha e ponto com <b>15 usuários</b> nomeados.</li><li>Setup da nuvem, 6 parcelas (mai a out): R$ 4.110,39</li><li>Adesão, 7 parcelas de R$ 3.404,71 (jun a dez): R$ 23.832,97</li><li>Mensalidades de set a dez, 4 × R$ 32.817,56: R$ 131.270,24</li><li>Com a consultoria, o total pago em 2026 é de <b>R$ 619.213,60</b>, sem outros pagamentos previstos no ano.</li></ul></details><details class="fact fx fx-proj"><summary><span class="fx-t"><b>R$ 466.902,50</b><span>previsão 2027 TOTVS</span></span><span class="plus" aria-hidden="true"></span></summary><ul class="fx-b"><li>Licenças Protheus contratadas: Backoffice completo com usuários <b>ilimitados</b> (compras, financeiro, fiscal, contabilidade etc.) e RH folha e ponto com <b>15 usuários</b> nomeados.</li><li>TOTVS, 12 mensalidades de R$ 32.817,56: R$ 393.810,72</li><li>TOTVS, parcelas da adesão (1 de R$ 3.404,71 e 11 de cerca de R$ 6.335,19): R$ 73.091,78</li><li>Valores antes do reajuste anual pelo IPCA.</li><li>Com o MXM e a consultoria, a previsão total de 2027 é de <b>R$ 670.407,26</b>, mais a manutenção da Keycorp.</li></ul></details><details class="fact fx fx-mxm"><summary><span class="fx-t"><b>R$ 65.217,60</b><span>previsão 2027 MXM</span></span><span class="plus" aria-hidden="true"></span></summary><ul class="fx-b"><li>30 licenças Full a R$ 362,32 por mês = R$ 10.869,60 por mês.</li><li>6 meses, de jan até o fim do contrato em 30/06/2027: R$ 65.217,60.</li><li>Licenças mantidas para consulta ao histórico. Preço médio da Full no 9º aditivo; a redução precisa ser formalizada com a MXM.</li></ul></details></div></div>
+  <div class="tv-grp"><span class="tv-gt">Consultoria e serviços</span>
+  <div class="facts tv-5"><div class="fact"><b>R$ 300.000,00</b><span>Keycorp · implantação, pacote de 2.000 h, pago</span></div><div class="fact"><b>R$ 160.000,00</b><span>MAXFE · consultoria encerrada em 30/11/2026, pago</span></div><details class="fact fx fx-pay"><summary><span class="fx-t"><b>R$ 460.000,00</b><span>pago em 2026 em consultoria</span></span><span class="plus" aria-hidden="true"></span></summary><ul class="fx-b"><li>Keycorp, implantação (2.000 h), pago integralmente: R$ 300.000,00</li><li>MAXFE, 8 meses a R$ 20 mil (abr a nov), pago integralmente: R$ 160.000,00</li></ul></details><details class="fact fx fx-proj"><summary><span class="fx-t"><b>R$ 138.287,16</b><span>previsão 2027 em consultoria, mais a manutenção da Keycorp</span></span><span class="plus" aria-hidden="true"></span></summary><ul class="fx-b"><li>EchoIA, se contratada para o ano todo: R$ 138.287,16, mais impostos.</li><li>Keycorp, manutenção do Protheus depois do go-live: valor a definir, sem proposta.</li></ul></details></div></div>
+  <details class="tv-big" open><summary><span class="tv-bt">Detalhamento do contrato do Protheus</span><span class="plus" aria-hidden="true"></span></summary><div class="tv-bb"><details class="tv-sec"><summary><span class="tv-st">Quanto custa por mês e por ano</span><span class="plus" aria-hidden="true"></span></summary><div class="tv-sb"><div class="charts">
+    <div class="chart"><h2>Quanto sai por mês</h2>
+      <div class="legend"><span><i class="sw sb-f"></i>Mensalidade</span><span><i class="sw sb-l"></i>Adesão</span><span><i class="sw sb-i"></i>Setup da nuvem</span></div>
+      <div class="br"><div class="br-lab"><b>Mai/2026</b><span>só setup da nuvem</span></div><div class="br-bar"><span class="sb sb-i" style="width:1.7%" title="Setup: R$ 685,07"></span></div><div class="br-val">R$ 685,07</div></div><div class="br"><div class="br-lab"><b>Jun–Ago/2026</b><span>adesão + setup</span></div><div class="br-bar"><span class="sb sb-l" style="width:8.7%" title="Adesão: R$ 3.404,71"></span><span class="sb sb-i" style="width:1.7%" title="Setup: R$ 685,07"></span></div><div class="br-val">R$ 4.089,78</div></div><div class="br"><div class="br-lab"><b>Set–Out/2026</b><span>começa a mensalidade</span></div><div class="br-bar"><span class="sb sb-f" style="width:83.8%" title="Mensalidade: R$ 32.817,56"></span><span class="sb sb-l" style="width:8.7%" title="Adesão: R$ 3.404,71"></span><span class="sb sb-i" style="width:1.7%" title="Setup: R$ 685,07"></span></div><div class="br-val">R$ 36.907,34</div></div><div class="br"><div class="br-lab"><b>Nov/26–Jan/27</b><span>fim do setup</span></div><div class="br-bar"><span class="sb sb-f" style="width:83.8%" title="Mensalidade: R$ 32.817,56"></span><span class="sb sb-l" style="width:8.7%" title="Adesão: R$ 3.404,71"></span></div><div class="br-val">R$ 36.222,27</div></div><div class="br"><div class="br-lab"><b>Fev/27–Mai/28</b><span>adesão sobe</span></div><div class="br-bar"><span class="sb sb-f" style="width:83.8%" title="Mensalidade: R$ 32.817,56"></span><span class="sb sb-l" style="width:16.2%" title="Adesão: R$ 6.335,19"></span></div><div class="br-val">R$ 39.152,75</div></div><div class="br"><div class="br-lab"><b>Jun/2028 em diante</b><span>só mensalidade</span></div><div class="br-bar"><span class="sb sb-f" style="width:83.8%" title="Mensalidade: R$ 32.817,56"></span></div><div class="br-val">R$ 32.817,56</div></div>
+      <p class="note">Valores sem reajuste. A mensalidade sobe todo ano pelo IPCA.</p>
+    </div>
+    <div class="chart"><h2>Quanto sai por ano</h2>
+      <div class="legend"><span><i class="sw sb-f"></i>Mensalidade</span><span><i class="sw sb-l"></i>Adesão</span><span><i class="sw sb-i"></i>Setup da nuvem</span></div>
+      <div class="br"><div class="br-lab"><b>2026</b><span>set a dez</span></div><div class="br-bar"><span class="sb sb-f" style="width:28.1%"></span><span class="sb sb-l" style="width:5.1%"></span><span class="sb sb-i" style="width:0.9%"></span></div><div class="br-val">R$ 159.213,60</div></div><div class="br"><div class="br-lab"><b>2027</b><span>ano cheio</span></div><div class="br-bar"><span class="sb sb-f" style="width:84.3%"></span><span class="sb sb-l" style="width:15.7%"></span></div><div class="br-val">R$ 466.902,50</div></div><div class="br"><div class="br-lab"><b>2028</b><span>ano cheio</span></div><div class="br-bar"><span class="sb sb-f" style="width:84.3%"></span><span class="sb sb-l" style="width:6.8%"></span></div><div class="br-val">R$ 425.487,25</div></div>
+      <p class="note">Em 2027, primeiro ano de operação, são cerca de R$ 466,9 mil antes do IPCA. A partir de 2029, só a mensalidade: cerca de R$ 393,8 mil por ano mais reajustes.</p>
+    </div>
+  </div></div></details>
+  <details class="tv-sec"><summary><span class="tv-st">Composição dos valores</span><span class="plus" aria-hidden="true"></span></summary><div class="tv-sb">
+    <div class="tv-tbl"><table>
+      <thead><tr><th>Item</th><th>Como paga</th><th class="n">Valor</th></tr></thead>
+      <tbody>
+        <tr><td><b>Intera Backoffice completo</b><small>Protheus: compras, financeiro, fiscal, contabilidade etc., usuários ilimitados</small></td><td>Mensal, desde 14/09/2026</td><td class="n">R$ 22.438,31</td></tr>
+        <tr><td><b>Intera RH: folha e ponto</b><small>15 usuários a R$ 691,95</small></td><td>Mensal, desde 14/09/2026</td><td class="n">R$ 10.379,25</td></tr>
+        <tr class="sub"><td><b>Mensalidade total</b></td><td></td><td class="n"><b>R$ 32.817,56</b></td></tr>
+        <tr><td><b>Adesão Intera RH</b></td><td rowspan="2">24 parcelas, jun/2026 a mai/2028</td><td class="n">R$ 65.071,74</td></tr>
+        <tr><td><b>Adesão Intera Backoffice</b></td><td class="n">R$ 63.529,54</td></tr>
+        <tr><td><b>Setup da nuvem</b></td><td>6 parcelas, mai a out/2026</td><td class="n">R$ 4.110,39</td></tr>
+        <tr class="sub"><td><b>Pagamentos únicos</b></td><td></td><td class="n"><b>R$ 132.711,67</b></td></tr>
+        <tr><td><b>TOTVS Transmite</b><small>10 mil documentos por ano incluídos</small></td><td>Por consumo</td><td class="n">R$ 0,55 por documento excedente</td></tr>
+        <tr><td><b>Nuvem excedente</b></td><td>Por consumo</td><td class="n">se passar da franquia</td></tr>
+      </tbody></table></div>
+  </div></details>
+  <details class="tv-sec"><summary><span class="tv-st">Consultoria e serviços</span><span class="plus" aria-hidden="true"></span></summary><div class="tv-sb">
+    <p class="hint">Além das licenças, a troca de sistema envolve implantação, consultoria e serviços. Toque no <strong>+</strong> para ver o detalhe de cada contrato.</p>
+    <div class="cs-list"><details class="cs-c"><summary><div class="cs-h"><span class="cs-st st-ok">Contratado · pago</span><b>Keycorp</b><small>Implantação do Protheus</small></div><div class="cs-v"><b>R$ 300.000,00</b><small>pacote de 2.000 horas (R$ 150 por hora)</small></div><span class="plus" aria-hidden="true"></span></summary><div class="cs-b"><ul><li>Parametrização, carga de dados, treinamento e operação assistida até o go-live.</li><li>Pago integralmente em 2026. Pelo cronograma de 03/12, 1.488 h (74,4%) das 2.000 h já foram executadas.</li><li>Valor informado pela diretoria. O contrato será anexado para conferência das condições.</li></ul></div></details><details class="cs-c"><summary><div class="cs-h"><span class="cs-st st-end">Encerrado em 30/11/2026 · pago</span><b>MAXFE Consultoria</b><small>Consultoria de TI e apoio à implantação</small></div><div class="cs-v"><b>R$ 160.000,00</b><small>contrato encerrado · 8 meses a R$ 20 mil por mês</small></div><span class="plus" aria-hidden="true"></span></summary><div class="cs-b"><ul><li>Fez a ponte entre o IDG, a TOTVS e a Keycorp na implantação, dentro de um escopo mais amplo de consultoria estratégica de TI (governança, contratos, segurança, ativos e LGPD).</li><li>Vigência prevista de 01/04/2026 a 01/04/2027, encerrada antes, em 30/11/2026. Foram 8 meses de serviço (abr a nov), a R$ 20 mil por mês: <b>R$ 160 mil</b>. O contrato previa R$ 240 mil em 12 parcelas.</li><li>Rateado entre Museu do Amanhã (32%), CULTSP PRO (25%), Museu das Amazônias (22%), Museu das Favelas (11%), Paço do Frevo (6%) e Museu do Jardim Botânico (4%).</li></ul></div></details><details class="cs-c"><summary><div class="cs-h"><span class="cs-st st-ev">Em avaliação</span><b>EchoIA</b><small>Inteligência artificial integrada ao Protheus</small></div><div class="cs-v"><b>R$ 11.523,93 por mês</b><small>sem impostos · cerca de R$ 138,3 mil por ano</small></div><span class="plus" aria-hidden="true"></span></summary><div class="cs-b"><ul><li>Assistente que consulta e opera o Protheus por conversa, com aprovação humana em toda gravação no sistema.</li><li>Proposta PROP-2026-013 v5, de 08/09/2026: 50 usuários (1 milhão de tokens cada), 2 ambientes Protheus, setup isento. Preço de tabela de R$ 18.572,00, com descontos de 15% (contrato anual) e 27% (negociado).</li><li>Condições propostas: contrato de 12 meses com renovação automática e reajuste pelo IPCA. Saída antes de 12 meses faz perder o desconto anual.</li><li>Proposta recebida e em avaliação, ainda não contratada. Como o prazo de validade indicado era de 30 dias, vale confirmar com a empresa que as condições se mantêm.</li></ul></div></details><details class="cs-c"><summary><div class="cs-h"><span class="cs-st st-fut">Previsto · sem proposta</span><b>Keycorp</b><small>Manutenção do Protheus após o go-live</small></div><div class="cs-v"><b>A definir</b><small>proposta ainda não recebida</small></div><span class="plus" aria-hidden="true"></span></summary><div class="cs-b"><ul><li>Suporte e evolução do sistema depois da implantação, a cargo da Keycorp.</li><li>Custo recorrente que entra no comparativo com o MXM assim que a proposta chegar.</li></ul></div></details></div>
+    <div class="tv-tbl cs-tot"><table>
+  <thead><tr><th>Visão consolidada do Protheus</th><th class="n">Pagamento único</th><th class="n">Por mês</th></tr></thead>
+  <tbody>
+    <tr><td><b>Licenças TOTVS</b><small>adesão e setup; mensalidade</small></td><td class="n">R$ 132.711,67</td><td class="n">R$ 32.817,56</td></tr>
+    <tr><td><b>Implantação Keycorp</b><small>pacote de 2.000 h</small></td><td class="n">R$ 300.000,00</td><td class="n">—</td></tr>
+    <tr><td><b>Consultoria MAXFE</b><small>8 meses a R$ 20 mil, encerrada</small></td><td class="n">R$ 160.000,00</td><td class="n">—</td></tr>
+    <tr class="sub"><td><b>Já contratado</b></td><td class="n"><b>≈ R$ 592.711,67</b></td><td class="n"><b>R$ 32.817,56</b></td></tr>
+    <tr><td><b>EchoIA</b><small>em avaliação, sem impostos</small></td><td class="n">isento</td><td class="n">+ R$ 11.523,93</td></tr>
+    <tr><td><b>Manutenção Keycorp</b><small>sem proposta</small></td><td class="n">—</td><td class="n">a definir</td></tr>
+  </tbody></table></div>
+  </div></details>
+  <details class="tv-sec"><summary><span class="tv-st">Linha do tempo</span><span class="plus" aria-hidden="true"></span></summary><div class="tv-sb">
+    <p class="hint">Toque no <strong>+</strong> para ver o detalhe.</p>
+    <div class="tline"><details class="ev"><summary><span class="ev-d">18/03/2026</span><span class="ev-t"><b>Proposta comercial AAQDR3</b><small>Modalidade TOTVS Intera, por assinatura</small></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b"><ul><li>Emitida em 18/03 e atualizada em 04/05/2026, com validade para assinatura até 22/05/2026.</li><li>Escopo: <b>Intera Backoffice</b> (Protheus, sem limite de usuários), <b>Intera RH</b> (folha e ponto, 15 usuários), nuvem TOTVS (Cloud Standard) e TOTVS Transmite (documentos eletrônicos).</li><li>Prazo <b>indeterminado</b>. Valores já incluem tributos; as retenções ficam com o IDG.</li><li>Preço do Backoffice definido pela faixa de receita do IDG: faixa 07, de R$ 75 milhões a R$ 150 milhões (receita declarada de R$ 119,7 milhões, ano-base 2024).</li></ul></div></details><details class="ev"><summary><span class="ev-d">14/05/2026</span><span class="ev-t"><b>1ª parcela do setup da nuvem</b><small>R$ 4.110,39 em 6 parcelas</small></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b"><ul><li>Cinco parcelas de R$ 685,07 e a última de R$ 685,04, de 14/05 a 13/10/2026.</li></ul></div></details><details class="ev"><summary><span class="ev-d">22/05/2026</span><span class="ev-t"><b>1º termo aditivo assinado</b><small>Ajusta cláusulas dos termos padrão da TOTVS</small></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b"><ul><li>Datado de 21/05/2026 e assinado eletronicamente junto com a proposta em 22/05/2026.</li><li>Não altera valores. Muda prazos de aviso, regras de pagamento, responsabilidade, auditoria e aceite de serviços (detalhe na seção abaixo).</li></ul></div></details><details class="ev"><summary><span class="ev-d">24/06/2026</span><span class="ev-t"><b>1ª parcela da adesão</b><small>R$ 128.601,28 em 24 parcelas</small></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b"><ul><li>Adesão é pagamento único pelo acesso às ofertas: <b>R$ 65.071,74</b> do Intera RH e <b>R$ 63.529,54</b> do Intera Backoffice.</li><li>8 parcelas de R$ 3.404,71 (jun/2026 a jan/2027) e 16 de cerca de R$ 6.335,19 (fev/2027 a mai/2028).</li></ul></div></details><details class="ev"><summary><span class="ev-d">14/09/2026</span><span class="ev-t"><b>1ª mensalidade</b><small>R$ 32.817,56 por mês</small></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b"><ul><li><b>Intera Backoffice completo:</b> R$ 22.438,31 por mês, usuários ilimitados.</li><li><b>Intera RH, folha e ponto:</b> 15 usuários a R$ 691,95 = R$ 10.379,25 por mês.</li><li>Reajuste anual pelo IPCA. O valor do Backoffice também é revisto a cada 12 meses conforme a receita declarada do IDG.</li></ul></div></details><details class="ev"><summary><span class="ev-d">24/02/2027</span><span class="ev-t"><b>Parcela da adesão sobe</b><small>De R$ 3.404,71 para R$ 6.335,19</small></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b"><ul><li>Com a mensalidade, o desembolso mensal com a TOTVS passa a cerca de <b>R$ 39,2 mil</b>, antes de reajuste.</li></ul></div></details><details class="ev"><summary><span class="ev-d">24/05/2028</span><span class="ev-t"><b>Última parcela da adesão</b><small>R$ 6.335,77</small></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b"><ul><li>A partir de jun/2028 resta só a mensalidade, cerca de <b>R$ 32,8 mil</b> por mês mais o IPCA acumulado.</li></ul></div></details></div>
+  </div></details>
+  <details class="tv-sec"><summary><span class="tv-st">O que o 1º termo aditivo estabelece</span><span class="plus" aria-hidden="true"></span></summary><div class="tv-sb">
+    <p class="hint">O aditivo ajusta os termos padrão da TOTVS. Toque no <strong>+</strong> para ver cada regra.</p>
+    <div class="tv-cl"><details class="ev"><summary><span class="ev-t"><b>Atraso de pagamento</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>Após atraso, a TOTVS notifica e dá 10 dias para regularizar. Depois disso pode suspender serviços e, se o atraso passar de 30 dias, rescindir.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Proibição de reter pagamentos</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>O IDG não pode reter valores devidos, por nenhum motivo. Se a TOTVS falhar, há até 20 dias para as partes combinarem o prazo de correção.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Equilíbrio econômico</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>Mudanças de mercado ou de lei que desequilibrem o contrato obrigam as partes a revisar os valores.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Cessão de crédito</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>A TOTVS pode ceder ou antecipar os recebíveis do contrato junto a instituições financeiras, avisando o IDG.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Limite de responsabilidade</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>A responsabilidade da TOTVS fica limitada ao que o IDG pagou nos 12 meses anteriores ao problema. Não cobre backup não contratado com a TOTVS nem integrações com sistemas de terceiros.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Descontinuação do sistema</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>A TOTVS pode descontinuar um software ou versão com 180 dias de aviso. O IDG pode então rescindir; migrar para o substituto pode exigir nova implantação, paga à parte.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Rescisão por descumprimento</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>Qualquer parte pode encerrar se o descumprimento não for corrigido em 30 dias após notificação.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Auditoria de uso</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>A TOTVS pode auditar o uso, com 48 h de aviso para visita. Uso acima do contratado é cobrado pela tabela atualizada; na reincidência, paga-se 3 vezes o valor.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Disponibilidade mínima</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>Nível de serviço da nuvem: 98% de disponibilidade por mês.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Redução de escopo</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>Para reduzir usuários ou aplicativos, aviso de 90 dias. A redução vale no mês seguinte ao fim do aviso.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Saída sem justa causa</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>Qualquer parte pode encerrar com 90 dias de aviso, pagando as mensalidades do período, sem multa. A adesão e o setup ainda não pagos vencem por inteiro.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Aceite dos serviços</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>O IDG tem 10 dias úteis para validar cada entrega. Silêncio vale como aceite, e a validação da homologação autoriza o go-live.</p></div></details><details class="ev"><summary><span class="ev-t"><b>Certificado de conclusão</b></span><span class="plus" aria-hidden="true"></span></summary><div class="ev-b tv-b"><p>Deve ser assinado em até 30 dias após o fim dos serviços. Sem manifestação, considera-se aceito.</p></div></details></div>
+  </div></details>
+  </div></details>
+  <p class="map-foot">Fontes: contrato MAXFE nº 2026-009; proposta EchoIA PROP-2026-013 v5; valor da Keycorp informado pela diretoria; Proposta comercial TOTVS AAQDR3 (emitida em 18/03/2026, versão de 04/05/2026) e Primeiro Aditivo ao Contrato, de 21/05/2026, assinados em 22/05/2026.</p>
+</section>
+</div>
 <div class="view" id="licencas" hidden>
 <div class="wrap lic">
 <header>
   <span class="eyebrow">IDG · Tecnologia da Informação</span>
   <h1>Licenças IDG</h1>
   <p class="lede">Contratos de TI do IDG, quanto custam por mês e como o custo se divide entre os equipamentos, além das contas Google ativas. Não se limita à migração do ERP.</p>
-  <div class="meta"><span>Fonte: planilha de medição da TI, versão de 30/11/2026</span><span>Contas Google: levantamento de 25/11/2026</span></div>
+  <div class="meta"><span>Fonte: planilha de medição da TI, versão de 30/11/2026</span><span>Contas Google: levantamento de 30/11/2026</span></div>
 </header>
 
 <section class="lic-kpis" aria-label="Números principais">
-  <div class="lk"><b>R$ 117,8 mil</b><span>por mês em 6 contratos de TI</span></div>
-  <div class="lk"><b>R$ 1,41 mi</b><span>por ano, no ritmo atual</span></div>
-  <div class="lk"><b>41%</b><span>do custo mensal é o MXM, o maior contrato</span></div>
-  <div class="lk"><b>695</b><span>contas Google ativas (548 de pessoas e 147 genéricas)</span></div>
+  <div class="lk"><b id="lkM">R$ 117,8 mil</b><span id="lkMs">por mês em 6 contratos de TI</span></div>
+  <div class="lk"><b id="lkA">R$ 1,41 mi</b><span>por ano, no ritmo atual</span></div>
+  <div class="lk"><b id="lkP">41%</b><span id="lkPs">do custo mensal é o MXM, o maior contrato</span></div>
+  <div class="lk"><b>692</b><span>contas Google ativas (543 de pessoas e 149 de serviço)</span></div>
 </section>
+<p class="mxm-note"><b>MXM pelo 9º aditivo, em assinatura:</b> R$ 48.275,95 por mês (75 Full e 102 Lite). A aba Contrato MXM mostra o 8º aditivo, que é o vigente: R$ 45.811,51 por mês (70 Full e 101 Lite).</p>
 
 <h2 class="lic-h2">Custo mensal por equipamento</h2>
 <div class="lic-bar"><div class="lic-chips" id="licCt" role="group" aria-label="Contratos"></div></div>
@@ -1394,35 +1545,37 @@ sc.querySelectorAll('[data-rk]').forEach(function(el){el.hidden=!(f==='all'||el.
   <div class="lic-seg" role="group" aria-label="Tipo de conta">
     <button type="button" data-t="t" aria-pressed="true">Todas</button>
     <button type="button" data-t="p" aria-pressed="false">Pessoas</button>
-    <button type="button" data-t="g" aria-pressed="false">Genéricas</button>
+    <button type="button" data-t="g" aria-pressed="false">De serviço</button>
   </div>
 </div>
 <div class="lic-tw"><table class="lic-t" id="licT"></table></div>
 <div class="lic-flow">
-  <div class="lf"><b>505</b><span>colaboradores ativos no DP, incluindo PJs fixos</span></div>
+  <div class="lf"><b>543</b><span>contas de pessoas ativas</span></div>
   <div class="lf-op">+</div>
-  <div class="lf"><b>43</b><span>contas nominais extras: ex-colaboradores mantidos e PJs eventuais</span></div>
-  <div class="lf-op">+</div>
-  <div class="lf"><b>147</b><span>contas genéricas de equipes e sistemas</span></div>
+  <div class="lf"><b>149</b><span>contas de serviço (equipes, atendimento e sistemas)</span></div>
   <div class="lf-op">=</div>
-  <div class="lf lf-tot"><b>695</b><span>contas ativas</span></div>
+  <div class="lf"><b>692</b><span>contas ativas em 30/11</span></div>
+  <div class="lf-op">+</div>
+  <div class="lf"><b>38</b><span>contas de folga no backup, rateadas proporcionalmente</span></div>
+  <div class="lf-op">=</div>
+  <div class="lf lf-tot"><b>730</b><span>contas contratadas na Esyworld</span></div>
 </div>
 
 <h2 class="lic-h2">Pontos a esclarecer</h2>
 <div class="lic-pend">
-  <div class="lp"><b>Contas no backup: 600, 695 ou 730?</b><span>O e-mail da TI fala em teto de 600 contas, com R$ 15,00 por conta excedente. A planilha de medição usa 730 contas contratadas a R$ 14,52, e há 695 ativas. O Orçamento já pediu esclarecimento.</span></div>
+  <div class="lp"><b>Contas no backup: 730 contratadas, 692 em uso</b><span>A TI esclareceu em 07/12: o contrato da Esyworld cobre até 730 contas, há 692 ativas, e as 38 de folga são rateadas proporcionalmente entre as unidades (por isso o Museu do Amanhã aparece com 245). Vale ajustar a capacidade na renovação.</span></div>
   <div class="lp"><b>Esyworld com vigência vencida</b><span>O contrato terminou em 30/09/2026 e está em renovação. Vale higienizar contas inativas e genéricas antes de renovar.</span></div>
   <div class="lp"><b>MXM com valor novo</b><span>A planilha usa o 9º aditivo, em assinatura: R$ 48.275,95 por mês, com 75 Full e 102 Lite. A aba Contrato MXM mostra o 8º aditivo (R$ 45.811,51, 70 Full e 101 Lite).</span></div>
   <div class="lp"><b>Monday sem contrato no Projuris</b><span>O valor mensal foi calculado pelo total anual. Falta localizar o contrato.</span></div>
   <div class="lp"><b>Google Workspace fora da planilha</b><span>O contrato do Google foi pedido, mas não aparece na medição de 30/11.</span></div>
   <div class="lp"><b>Medição mensal pela TI</b><span>O Orçamento pediu que a TI faça a medição todo mês, com valor total, memória de cálculo e valor rateado por equipamento. A TI recomenda validar com o Jurídico os aditivos do novo critério de rateio.</span></div>
 </div>
-<footer>Elaborado a partir da planilha "Contagem Licenças TI", versão de 30/11/2026, e das mensagens da TI e do Orçamento de 25/11 a 03/12/2026.</footer>
+<footer>Elaborado a partir da planilha "Contagem Licenças TI", versão de 30/11/2026, e das mensagens da TI e do Orçamento de 25/11 a 07/12/2026.</footer>
 </div>
 </div>
 <script>
 (function(){
-  var names=['apresentacao','mapa','reunioes','cronograma','contrato','licencas'];
+  var names=['apresentacao','mapa','reunioes','cronograma','contrato','totvs','licencas'];
   function $(id){return document.getElementById(id);}
   function setHash(h){try{history.replaceState(null,'','#'+h);}catch(e){}}
   var current='apresentacao';
@@ -1501,7 +1654,7 @@ sc.querySelectorAll('[data-rk]').forEach(function(el){el.hidden=!(f==='all'||el.
 })();
 </script><script>
 (function(){
-  var D={"eq": ["MDA", "CULTSP PRO", "FAV", "MAZ", "IDG", "PDF", "MJB", "FMA"], "eqn": {"MDA": "Museu do Amanhã", "CULTSP PRO": "CULTSP PRO", "FAV": "Museu das Favelas", "MAZ": "Museu das Amazônias", "IDG": "IDG (sede)", "PDF": "Paço do Frevo", "MJB": "Museu do Jardim Botânico", "FMA": "Fundo da Mata Atlântica"}, "ct": [{"id": "mxm", "n": "MXM", "r": {"MDA": 19142.22, "CULTSP PRO": 8543.81, "FAV": 3265.22, "MAZ": 7213.86, "IDG": 3461.07, "PDF": 2701.13, "MJB": 1894.04, "FMA": 2054.59}, "q": {"MDA": "71 usuários", "CULTSP PRO": "32 usuários", "FAV": "13 usuários", "MAZ": "27 usuários", "IDG": "10 usuários", "PDF": "11 usuários", "MJB": "7 usuários", "FMA": "7 usuários"}}, {"id": "fw", "n": "El Canary Firewall", "r": {"MDA": 8049.75, "CULTSP PRO": 4502.17, "FAV": 2869.94, "MAZ": 4502.17, "IDG": 4457.73, "PDF": 1451.16, "MJB": 1451.16, "FMA": 0}, "q": {"MDA": "29,5%", "CULTSP PRO": "16,5%", "FAV": "10,5%", "MAZ": "16,5%", "IDG": "16,3%", "PDF": "5,3%", "MJB": "5,3%", "FMA": "—"}}, {"id": "esy", "n": "Esyworld", "r": {"MDA": 5209.8, "CULTSP PRO": 2822.52, "FAV": 2174.76, "MAZ": 972.84, "IDG": 993.0, "PDF": 551.76, "MJB": 818.76, "FMA": 116.16}, "q": {"MDA": "245 contas", "CULTSP PRO": "175 contas", "FAV": "111 contas", "MAZ": "67 contas", "IDG": "49 contas", "PDF": "38 contas", "MJB": "37 contas", "FMA": "8 contas"}}, {"id": "elc", "n": "El Canary Consultoria", "r": {"MDA": 4116.99, "CULTSP PRO": 2945.78, "FAV": 1863.29, "MAZ": 1135.72, "IDG": 816.3, "PDF": 638.84, "MJB": 621.1, "FMA": 141.97}, "q": {"MDA": "232 contas", "CULTSP PRO": "166 contas", "FAV": "105 contas", "MAZ": "64 contas", "IDG": "46 contas", "PDF": "36 contas", "MJB": "35 contas", "FMA": "8 contas"}}, {"id": "mor", "n": "Moretti Soluções", "r": {"MDA": 4023.12, "CULTSP PRO": 2878.61, "FAV": 1820.81, "MAZ": 1109.83, "IDG": 797.69, "PDF": 624.28, "MJB": 606.94, "FMA": 138.73}, "q": {"MDA": "232 contas", "CULTSP PRO": "166 contas", "FAV": "105 contas", "MAZ": "64 contas", "IDG": "46 contas", "PDF": "36 contas", "MJB": "35 contas", "FMA": "8 contas"}}, {"id": "mon", "n": "Monday", "r": {"MDA": 2664.54, "CULTSP PRO": 242.23, "FAV": 349.89, "MAZ": 511.38, "IDG": 107.66, "PDF": 53.83, "MJB": 188.4, "FMA": 134.57}, "q": {"MDA": "99 licenças", "CULTSP PRO": "9 licenças", "FAV": "13 licenças", "MAZ": "19 licenças", "IDG": "4 licenças", "PDF": "2 licenças", "MJB": "7 licenças", "FMA": "5 licenças"}}], "acc": [{"s": "MDA", "n": "Museu do Amanhã", "p": 209, "g": 16}, {"s": "CULTSP PRO", "n": "CULTSP PRO", "p": 111, "g": 55}, {"s": "FAV", "n": "Museu das Favelas", "p": 70, "g": 35}, {"s": "MAZ", "n": "Museu das Amazônias", "p": 50, "g": 13}, {"s": "IDG", "n": "IDG (sede)", "p": 34, "g": 11}, {"s": "PDF", "n": "Paço do Frevo", "p": 28, "g": 8}, {"s": "MJB", "n": "Museu do Jardim Botânico", "p": 32, "g": 3}, {"s": "TI", "n": "TI", "p": 9, "g": 3}, {"s": "FMA", "n": "Fundo da Mata Atlântica", "p": 5, "g": 3}]}, sel={}, open={};
+  var D={"eq": ["MDA", "CULTSP PRO", "FAV", "MAZ", "IDG", "PDF", "MJB", "FMA"], "eqn": {"MDA": "Museu do Amanhã", "CULTSP PRO": "CULTSP PRO", "FAV": "Museu das Favelas", "MAZ": "Museu das Amazônias", "IDG": "IDG (sede)", "PDF": "Paço do Frevo", "MJB": "Museu do Jardim Botânico", "FMA": "Fundo da Mata Atlântica"}, "ct": [{"id": "mxm", "n": "MXM", "r": {"MDA": 19142.22, "CULTSP PRO": 8543.81, "FAV": 3265.22, "MAZ": 7213.86, "IDG": 3461.07, "PDF": 2701.13, "MJB": 1894.04, "FMA": 2054.59}, "q": {"MDA": "71 usuários", "CULTSP PRO": "32 usuários", "FAV": "13 usuários", "MAZ": "27 usuários", "IDG": "10 usuários", "PDF": "11 usuários", "MJB": "7 usuários", "FMA": "7 usuários"}}, {"id": "fw", "n": "El Canary Firewall", "r": {"MDA": 8049.75, "CULTSP PRO": 4502.17, "FAV": 2869.94, "MAZ": 4502.17, "IDG": 4457.73, "PDF": 1451.16, "MJB": 1451.16, "FMA": 0}, "q": {"MDA": "29,5%", "CULTSP PRO": "16,5%", "FAV": "10,5%", "MAZ": "16,5%", "IDG": "16,3%", "PDF": "5,3%", "MJB": "5,3%", "FMA": "—"}}, {"id": "esy", "n": "Esyworld", "r": {"MDA": 5209.8, "CULTSP PRO": 2822.52, "FAV": 2174.76, "MAZ": 972.84, "IDG": 993.0, "PDF": 551.76, "MJB": 818.76, "FMA": 116.16}, "q": {"MDA": "245 contas", "CULTSP PRO": "175 contas", "FAV": "111 contas", "MAZ": "67 contas", "IDG": "49 contas", "PDF": "38 contas", "MJB": "37 contas", "FMA": "8 contas"}}, {"id": "elc", "n": "El Canary Consultoria", "r": {"MDA": 4116.99, "CULTSP PRO": 2945.78, "FAV": 1863.29, "MAZ": 1135.72, "IDG": 816.3, "PDF": 638.84, "MJB": 621.1, "FMA": 141.97}, "q": {"MDA": "232 contas", "CULTSP PRO": "166 contas", "FAV": "105 contas", "MAZ": "64 contas", "IDG": "46 contas", "PDF": "36 contas", "MJB": "35 contas", "FMA": "8 contas"}}, {"id": "mor", "n": "Moretti Soluções", "r": {"MDA": 4023.12, "CULTSP PRO": 2878.61, "FAV": 1820.81, "MAZ": 1109.83, "IDG": 797.69, "PDF": 624.28, "MJB": 606.94, "FMA": 138.73}, "q": {"MDA": "232 contas", "CULTSP PRO": "166 contas", "FAV": "105 contas", "MAZ": "64 contas", "IDG": "46 contas", "PDF": "36 contas", "MJB": "35 contas", "FMA": "8 contas"}}, {"id": "mon", "n": "Monday", "r": {"MDA": 2664.54, "CULTSP PRO": 242.23, "FAV": 349.89, "MAZ": 511.38, "IDG": 107.66, "PDF": 53.83, "MJB": 188.4, "FMA": 134.57}, "q": {"MDA": "99 licenças", "CULTSP PRO": "9 licenças", "FAV": "13 licenças", "MAZ": "19 licenças", "IDG": "4 licenças", "PDF": "2 licenças", "MJB": "7 licenças", "FMA": "5 licenças"}}], "acc": [{"s": "MDA", "n": "Museu do Amanhã", "p": 213, "g": 19}, {"s": "CULTSP PRO", "n": "CULTSP PRO", "p": 111, "g": 55}, {"s": "FAV", "n": "Museu das Favelas", "p": 70, "g": 35}, {"s": "MAZ", "n": "Museu das Amazônias", "p": 50, "g": 14}, {"s": "IDG", "n": "IDG (sede)", "p": 34, "g": 12}, {"s": "PDF", "n": "Paço do Frevo", "p": 28, "g": 8}, {"s": "MJB", "n": "Museu do Jardim Botânico", "p": 32, "g": 3}, {"s": "FMA", "n": "Fundo da Mata Atlântica", "p": 5, "g": 3}]}, sel={}, open={};
   D.ct.forEach(function(c){sel[c.id]=1;});
   var M=document.getElementById('licM'), T=document.getElementById('licT'); if(!M) return;
   function brl(v){return 'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});}
@@ -1521,6 +1674,14 @@ sc.querySelectorAll('[data-rk]').forEach(function(el){el.hidden=!(f==='all'||el.
     });
     h+='</tbody><tfoot><tr><td>Total ('+cs.length+' contrato'+(cs.length===1?'':'s')+')</td><td class="n">'+brl(tot)+'</td><td class="n">'+brl(tot*12)+'</td><td></td><td class="bar"></td></tr></tfoot>';
     M.innerHTML=h;
+    var all=0; D.ct.forEach(function(c){for(var k in c.r) all+=c.r[k];});
+    function fm(v){return v>=1e6?'R$ '+(v/1e6).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+' mi':'R$ '+(v/1000).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})+' mil';}
+    var a=allOn(), nm=cs.map(function(c){return c.n;});
+    document.getElementById('lkM').textContent=fm(tot);
+    document.getElementById('lkMs').textContent=a?'por mês em 6 contratos de TI':'por mês: '+(nm.length===1?nm[0]:nm.length+' contratos selecionados');
+    document.getElementById('lkA').textContent=fm(tot*12);
+    if(a){document.getElementById('lkP').textContent='41%';document.getElementById('lkPs').textContent='do custo mensal é o MXM, o maior contrato';}
+    else{document.getElementById('lkP').textContent=Math.round(100*tot/all)+'%';document.getElementById('lkPs').textContent='do custo mensal de TI ('+(nm.length===1?nm[0]:'seleção')+')';}
   }
   cb.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.getAttribute('data-c');
     if(k==='all'){D.ct.forEach(function(c){sel[c.id]=1;});}
@@ -1533,9 +1694,9 @@ sc.querySelectorAll('[data-rk]').forEach(function(el){el.hidden=!(f==='all'||el.
   function renderT(){
     var A=D.acc.slice().sort(function(a,b){return val(b,typ)-val(a,typ);});
     var tot=A.reduce(function(a,u){return a+val(u,typ);},0), mx=Math.max.apply(null,A.map(function(u){return val(u,typ);}));
-    var h='<thead><tr><th>Equipamento</th><th class="n">Pessoas</th><th class="n">Genéricas</th><th class="n">Total</th><th class="n">%</th><th class="bar"></th></tr></thead><tbody>';
+    var h='<thead><tr><th>Equipamento</th><th class="n">Pessoas</th><th class="n">De serviço</th><th class="n">Total</th><th class="n">%</th><th class="bar"></th></tr></thead><tbody>';
     A.forEach(function(u){var v=val(u,typ);h+='<tr><td class="u"><b>'+u.n+'</b></td><td class="n'+(typ==='p'?' on':'')+'">'+u.p+'</td><td class="n'+(typ==='g'?' on':'')+'">'+u.g+'</td><td class="n'+(typ==='t'?' on':'')+'">'+(u.p+u.g)+'</td><td class="n">'+(100*v/tot).toFixed(1).replace('.',',')+'%</td><td class="bar"><span style="width:'+(100*v/mx).toFixed(1)+'%"></span></td></tr>';});
-    h+='</tbody><tfoot><tr><td>Total</td><td class="n">548</td><td class="n">147</td><td class="n">695</td><td></td><td class="bar"></td></tr></tfoot>';
+    h+='</tbody><tfoot><tr><td>Total</td><td class="n">543</td><td class="n">149</td><td class="n">692</td><td></td><td class="bar"></td></tr></tfoot>';
     T.innerHTML=h;
   }
   document.querySelector('.lic-seg').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;typ=b.getAttribute('data-t');
