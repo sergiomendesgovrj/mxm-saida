@@ -1172,7 +1172,8 @@ sc.querySelectorAll('[data-rk]').forEach(function(el){el.hidden=!(f==='all'||el.
 <div class="view" id="reunioes" hidden>
 <div class="meet-bar"><div class="meet-in">
   <span class="meet-lab">Reunião</span>
-  <button type="button" class="meet-btn" data-meet="m1712" aria-pressed="true">17/12/2026 · Grupo de transição</button>
+  <button type="button" class="meet-btn" data-meet="m2112" aria-pressed="true">21/12/2026 · Reunião de diretoria</button>
+  <button type="button" class="meet-btn" data-meet="m1712" aria-pressed="false">17/12/2026 · Grupo de transição</button>
   <button type="button" class="meet-btn" data-meet="m1012s" aria-pressed="false">10/12/2026 · Proposta de suporte Keycorp</button>
   <button type="button" class="meet-btn" data-meet="m1012" aria-pressed="false">10/12/2026 · Grupo de transição</button>
   <button type="button" class="meet-btn" data-meet="m0412" aria-pressed="false">04/12/2026 · Reunião com a Keycorp</button>
@@ -1181,7 +1182,67 @@ sc.querySelectorAll('[data-rk]').forEach(function(el){el.hidden=!(f==='all'||el.
   <button type="button" class="meet-btn" data-meet="m1911" aria-pressed="false">19/11/2026 · 2º ponto de controle</button>
   <button type="button" class="meet-btn" data-meet="m1211" aria-pressed="false">12/11/2026 · 1ª reunião</button>
 </div></div>
-<div class="meeting" id="m1712">
+<div class="meeting" id="m2112">
+<div class="wrap">
+<header>
+  <span class="eyebrow">IDG · Reunião de Diretoria</span>
+  <h1>Reunião de diretoria · 21/12/2026</h1>
+  <p class="lede">Apresentação da transição para o Protheus à diretoria e tarefas da saída do MXM.</p>
+  <div class="meta"><span>Reunião de 21/12/2026</span><span>Base: anotações automáticas e transcrição</span><span>Só o item Protheus</span></div>
+</header>
+<section class="facts" aria-label="Números citados na reunião">
+  <div class="fact"><b>04/01/2027</b><span>go-live mantido</span></div>
+  <div class="fact"><b>86%</b><span>da implantação concluída</span></div>
+  <div class="fact"><b>30</b><span>licenças do MXM até 30/06/2027</span></div>
+  <div class="fact"><b>3 meses</b><span>de operação assistida</span></div>
+</section>
+<section class="summary" aria-label="Resumo">
+  <h2>Em resumo</h2>
+  <ul>
+    <li>A diretoria confirmou o go-live em <strong>04/01</strong> e fixou a operação assistida em 3 meses.</li>
+    <li>O MXM fica com <strong>30 licenças até 30/06/2027</strong>; o uso será revisto no fim de janeiro.</li>
+    <li>A MXM não exporta o backup: o acesso aos dados será pelas APIs e pelas licenças. Falta definir como guardar 5 anos de histórico com o rastro das aprovações.</li>
+    <li>Folha passa a ser operada no Protheus; a contabilidade será internalizada depois do balanço de 2026.</li>
+  </ul>
+</section>
+<div class="toolbar">
+  <p>Toque no <strong>+</strong> para abrir cada seção.</p>
+  <button type="button" class="toggleAll" data-scope="m2112" aria-pressed="false">Abrir tudo</button>
+</div>
+<div class="sections">
+<details class="sec" id="r21-reuniao">
+  <summary><span class="num">01</span><span class="st"><h2>A reunião</h2><small>Item Protheus da reunião de diretoria</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><p>Reunião de diretoria com várias pautas. Este registro traz só o item da transição para o Protheus, apresentado pelo Sergio com a Keycorp, e a discussão que veio depois.</p><p><strong>Participantes:</strong> Ricardo Piquet, Sergio Mendes, Cristiano Vasconcelos, Daniel Bruch, Daniela do Amaral Alfonsi, Isabella de Faria Carneiro, Maria Clara Guedes de Castro, Luciana Félix, Natalia Cunha, Raquel Verdenacci, Fabio Scarano, entre outros. Luiz Lima e Nicole participaram do item Protheus.</p></div>
+</details>
+<details class="sec" id="r21-status">
+  <summary><span class="num">02</span><span class="st"><h2>Protheus: status e decisões</h2><small>Go-live mantido em 04/01</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li>A implantação está em 86%, com 12 módulos acima de 89%. O go-live segue em 04/01/2027.</li><li>A segunda onda de ajustes começa em março de 2027.</li><li>O módulo de RH avançou depois da parametrização das verbas e da leitura do arquivo do ponto.</li><li><strong>Operação assistida:</strong> ficou fixada em 3 meses, seguidos de mais 3 meses de refinamentos.</li><li><strong>Melhorias:</strong> os pedidos de melhoria serão centralizados e avaliados por um grupo de governança, às quintas.</li><li><strong>Custos:</strong> o idg investiu cerca de R$ 609 mil em 2026, e o suporte de cerca de R$ 28 mil por mês foi apresentado.</li></ul></div>
+</details>
+<details class="sec" id="r21-mxm">
+  <summary><span class="num">03</span><span class="st"><h2>Licenças e histórico do MXM</h2><small>30 licenças até 30/06/2027</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li><strong>Luiz Lima (~01:17):</strong> a MXM não vai exportar o backup. O acesso aos dados será pelas APIs da MXM e pelas licenças ativas. Enquanto houver licenças, o idg pode usar os relatórios dinâmicos e exportar o máximo para planilha e PDF.</li><li><strong>Sergio (~01:19):</strong> 30 licenças até o fim do contrato, em 30/06/2027, por segurança. Ao final, o idg desliga o MXM e não depende mais dele. O uso pode ser medido em janeiro e a quantidade reduzida depois.</li><li><strong>Luciana (~01:20):</strong> tinha recebido uma proposta de manter 6 licenças. Acha prudente ficar com 30 e avaliar no fim de janeiro.</li><li><strong>Dani (~01:21):</strong> para auditoria, não basta PDF ou anexo: é preciso mostrar no sistema que cada item foi aprovado por quem devia. Hoje São Paulo ainda consulta processos de 2022 no MXM. Pediu um mecanismo seguro para pelo menos 5 anos de histórico.</li><li><strong>Clara (~01:23):</strong> usar os 6 meses para entender o que auditorias e prestações de contas exigem e o que o backup garante. Se não cobrir tudo, estudar manter um número bem reduzido de licenças.</li><li><strong>Nicole (~01:24):</strong> há duas prestações de contas grandes de São Paulo, em 01/03 e 30/03. As 30 licenças foram pensadas para pontos focais de cada área; licença sem uso por 30 a 60 dias será cortada ou remanejada.</li><li><strong>Natalia (~01:26):</strong> lembrou a gestão arquivística, obrigação legal em São Paulo. A Dani disse que o Protheus já padroniza a descrição e o nome dos documentos.</li></ul></div>
+</details>
+<details class="sec" id="r21-folha">
+  <summary><span class="num">04</span><span class="st"><h2>Folha e contabilidade</h2><small>Internalização progressiva</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li>A folha será operada internamente, no Protheus, com a MCS só como consultoria de apoio durante a transição.</li><li>A internalização da folha será progressiva, para evitar falhas de gestão externa.</li><li>A contabilidade será internalizada depois do fechamento do balanço de 2026, previsto para março ou abril.</li></ul></div>
+</details>
+<details class="sec" id="r21-governanca">
+  <summary><span class="num">05</span><span class="st"><h2>Parametrizações e Compras</h2><small>Pontos levantados pela Dani</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li>A Dani destacou a importância de separar parametrizações gerais de customizações de cada unidade.</li><li>Compras não levou seus operadores às reuniões de escuta, o que gerou surpresas no treinamento.</li><li>A TI do idg pode assumir cadastros e controle de acesso, para Processos focar em fluxos e campos.</li><li>Pedidos que aumentam custo, como novas licenças, passam a ser centralizados com o Luiz Lima e o Sergio.</li></ul></div>
+</details>
+<details class="sec" id="r21-tarefas-mxm">
+  <summary><span class="num">06</span><span class="st"><h2>Tarefas da saída do MXM</h2><small>4 sem responsável</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><div class="tbl"><table><thead><tr><th>Tarefa</th><th>Responsável</th><th>Quando</th></tr></thead><tbody><tr><td>Reunião técnica com a MXM para definir o acesso à base de dados pelas APIs e as licenças</td><td>Luiz Lima e Leandro (Keycorp)</td><td>Terça, 22/12</td></tr><tr><td>Enviar à Dani a lista dos pontos focais das 30 licenças, para conferir os acessos do time de São Paulo</td><td>Nicole</td><td>A combinar</td></tr><tr><td>Acompanhar o uso das 30 licenças, cortando ou remanejando as que não forem usadas, e avaliar no fim de janeiro quantas são necessárias</td><td>Nicole</td><td>30 a 60 dias a partir de janeiro</td></tr><tr><td>Incluir a projeção de economia de 2027, comparando o custo da TOTVS com o do MXM</td><td>Sergio</td><td>A combinar</td></tr><tr><td>Definir um mecanismo seguro de consulta ao histórico, com 5 anos de dados e o rastro das aprovações, para auditorias e prestação de contas</td><td><strong>Sem responsável</strong></td><td>Até 30/06/2027</td></tr><tr><td>Mapear o que auditorias e prestações de contas exigem e o que é possível exportar; se não cobrir 100%, estudar manter um número bem reduzido de licenças depois de junho</td><td><strong>Sem responsável</strong></td><td>Ao longo dos 6 meses</td></tr><tr><td>Exportar o máximo pelos relatórios dinâmicos do MXM (planilha e PDF) enquanto houver licenças</td><td><strong>Sem responsável</strong></td><td>Até 30/06/2027</td></tr><tr><td>Garantir as consultas ao MXM das prestações de contas de São Paulo</td><td><strong>Sem responsável</strong></td><td>01/03 e 30/03/2027</td></tr><tr><td>Confirmar com a MXM a formalização da redução para 30 licenças, pedida em 16/12</td><td>Luiz Lima (TI), com apoio de Compras</td><td>Antes de 04/01</td></tr></tbody></table></div><p class="note">As tarefas sem responsável são as mais críticas: tratam do histórico que auditorias e prestações de contas vão pedir depois de 30/06/2027. Uma sugestão é a Nicole liderar, com o Luiz Lima na parte técnica e a Clara na jurídica.</p></div>
+</details>
+<details class="sec" id="r21-tarefas-outras">
+  <summary><span class="num">07</span><span class="st"><h2>Outros encaminhamentos do Protheus</h2><small>Treinamento, orçamento e suporte</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><div class="tbl"><table><thead><tr><th>Tarefa</th><th>Responsável</th><th>Quando</th></tr></thead><tbody><tr><td>Definir a agenda do treinamento dos diretores no Protheus, com enquete no grupo da diretoria, em 2 grupos (início e meados de janeiro)</td><td>Sergio, com apoio da Isabella</td><td>Antes ou logo depois de 04/01</td></tr><tr><td>Consolidar as melhorias do Protheus para apresentar ao conselho</td><td>Sergio</td><td>Janeiro</td></tr><tr><td>Tratar com a Alexandra a alocação no orçamento do suporte da Keycorp</td><td>Sergio e Alexandra</td><td>A combinar</td></tr><tr><td>Verificar no orçamento onde alocar o custo mensal do suporte e a margem de negociação</td><td>Cristiano e Alexandra</td><td>A combinar</td></tr><tr><td>Avaliar a TI do idg como primeiro nível (cadastros e controle de acesso), deixando Processos com fluxos e campos</td><td>Sergio</td><td>A combinar</td></tr><tr><td>Definir e comunicar o novo escopo do analista de processos: deixa de ser help desk</td><td>Sem responsável</td><td>A combinar</td></tr><tr><td>Centralizar com Luiz Lima e Sergio os pedidos que aumentam custo, como novas licenças</td><td>Sem responsável</td><td>A partir de agora</td></tr><tr><td>Entender por que os compradores não participaram das reuniões de escuta</td><td>Sem responsável</td><td>Janeiro</td></tr><tr><td>Revisitar os POPs do idg depois da estabilização, sem mudar as políticas</td><td>Sem responsável</td><td>Depois da estabilização</td></tr><tr><td>Consolidar a avaliação de reação dos treinamentos e compartilhar com a Keycorp</td><td>Isabella</td><td>Esta semana</td></tr><tr><td>Executar os refinos e a carga do ponto eletrônico, com a base apurada com a MCS</td><td>Keycorp</td><td>Esta semana</td></tr><tr><td>Verificar a solução de IA da TOTVS na reunião com a equipe e o gerente de contas</td><td>Luiz Lima</td><td>Esta ou a próxima semana</td></tr><tr><td>Conhecer a gestão documental do Fluig, da TOTVS</td><td>Dani e Luiz Lima</td><td>21/12, 15h30</td></tr></tbody></table></div></div>
+</details>
+</div>
+<footer>Elaborado a partir das anotações automáticas e da transcrição da reunião de diretoria de 21/12/2026. Os horários citados são da gravação.</footer>
+</div>
+</div>
+<div class="meeting" id="m1712" hidden>
 <div class="wrap">
 <header>
   <span class="eyebrow">IDG · Comitê de Transição do ERP</span>
