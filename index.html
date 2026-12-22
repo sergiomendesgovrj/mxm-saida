@@ -1095,6 +1095,90 @@ dialog.xd::backdrop{background:rgba(10,20,28,.55)}
 #deck .hl-tag{display:inline-block;background:#E07A2E;color:#fff;font-size:.66rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin-bottom:4px}
 
 @media (max-width:820px){#deck .deck-nav{padding-right:52px}#deck .nav-secret{right:2px}}
+</style><style id="plano-css">
+#plano .pl-wrap{max-width:1240px;margin:0 auto;padding:28px 20px 60px}
+#plano .pl-eb{font:700 12px/1.2 var(--mono,ui-monospace,Menlo,monospace);letter-spacing:.12em;text-transform:uppercase;color:#C2410C}
+#plano h1{font-size:clamp(26px,3.4vw,40px);line-height:1.12;margin:8px 0 10px;color:var(--ink);font-weight:400}
+#plano h1 b{font-weight:800}
+#plano .pl-lede{color:var(--muted);font-size:17px;max-width:820px;margin:0 0 22px;line-height:1.55}
+#plano .pl-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}
+#plano .pl-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 18px 8px}
+#plano .pl-ctl{display:flex;flex-wrap:wrap;gap:14px 26px;margin-bottom:14px}
+#plano .pl-lab{display:block;font:700 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+#plano .seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+#plano .seg button{border:0;border-right:1px solid var(--line);background:none;color:var(--ink);font:600 13.5px/1 inherit;padding:9px 12px;cursor:pointer;min-height:36px}
+#plano .seg button:last-child{border-right:0}
+#plano .seg button[aria-pressed="true"]{background:#14213D;color:#fff}
+#plano .seg button:focus-visible{outline:2px solid #C2410C;outline-offset:-2px}
+#plano .pl-axis,#plano .pl-row{display:grid;grid-template-columns:minmax(0,1fr) 160px minmax(0,1.25fr);gap:12px;align-items:center}
+#plano .pl-axis{padding:8px 0 6px;border-bottom:1px solid var(--line)}
+#plano .pl-axis .ax-h{font:700 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+#plano .pl-ax2{position:relative;height:30px}
+#plano .pl-ax2 .pl-mk{position:absolute;top:0;bottom:0;border-left:1px dashed var(--line)}
+#plano .pl-ax2 .pl-mk span{position:absolute;top:2px;left:4px;font:600 11px/1 ui-monospace,Menlo,monospace;color:var(--muted);white-space:nowrap}
+#plano .pl-ax2 .pl-today,#plano .bar-tl .pl-today{position:absolute;top:-4px;bottom:-4px;border-left:2px solid #E07A2E;z-index:2}
+#plano .pl-ax2 .pl-today b{position:absolute;bottom:0;left:4px;font:700 10.5px/1 ui-monospace,monospace;color:#E07A2E;white-space:nowrap}
+#plano .pl-ax2 .pl-gl,#plano .bar-tl .pl-gl{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed #14213D;z-index:1}
+#plano .pl-ax2 .pl-gl b{position:absolute;bottom:0;left:4px;font:700 10.5px/1 ui-monospace,monospace;color:var(--ink);white-space:nowrap}
+#plano .pl-grp{margin-top:16px}
+#plano .pl-gh{display:flex;align-items:center;gap:10px;padding:6px 0 6px 10px;border-left:4px solid var(--fc);font:700 12.5px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--fc)}
+#plano .pl-gh small{color:var(--muted);letter-spacing:.06em}
+#plano .pl-it{border-bottom:1px solid var(--line)}
+#plano .pl-row{width:100%;background:none;border:0;padding:11px 0;text-align:left;cursor:pointer;color:var(--ink);font:inherit}
+#plano .pl-row:hover{background:color-mix(in srgb,var(--fc) 6%,transparent)}
+#plano .pl-row:focus-visible{outline:2px solid var(--fc);outline-offset:2px}
+#plano .pl-t{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.35}
+#plano .pl-t .ck{flex:0 0 auto;width:20px;height:20px;border-radius:50%;border:2px solid var(--fc);display:grid;place-items:center;font-size:12px;color:#fff;margin-top:1px;transition:transform .15s}
+#plano .pl-it.done .ck{background:var(--fc)}
+#plano .pl-it.open .ck{transform:rotate(45deg)}
+#plano .pl-it.done .pl-t span.tx{color:var(--muted);text-decoration:line-through;text-decoration-thickness:1px}
+#plano .pl-r{font-size:13px;line-height:1.3;color:var(--ink)}
+#plano .pl-r.none{color:#B45309;font-weight:700}
+#plano .pl-r small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+#plano .bar-tl{position:relative;height:22px;background:repeating-linear-gradient(90deg,transparent 0 calc(var(--wk) - 1px),var(--line) calc(var(--wk) - 1px) var(--wk));border-radius:6px}
+#plano .bar{position:absolute;top:4px;height:14px;border-radius:7px;background:var(--fc);min-width:10px;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+#plano .bar.and{background:repeating-linear-gradient(45deg,var(--fc) 0 6px,color-mix(in srgb,var(--fc) 70%,#fff) 6px 12px)}
+#plano .bar.fazer{background:color-mix(in srgb,var(--fc) 30%,transparent);border:2px solid var(--fc)}
+#plano .bar.ok{background:color-mix(in srgb,var(--fc) 35%,transparent)}
+#plano .bar.late{border:2px solid #C81E1E;box-shadow:0 0 0 2px rgba(200,30,30,.18)}
+#plano .bar.cut-l{border-top-left-radius:0;border-bottom-left-radius:0}
+#plano .bar.cut-r{border-top-right-radius:0;border-bottom-right-radius:0}
+#plano .pill{display:inline-block;font:700 11px/1 ui-monospace,monospace;letter-spacing:.04em;padding:4px 7px;border-radius:999px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+#plano .pill.late{background:#FDE2E1;color:#B42318}
+#plano .pill.go{background:#E8EEF9;color:#1E3A8A}
+#plano .pill.none{background:#FEF3C7;color:#92400E}
+#plano .pl-det{display:none;padding:0 0 14px 30px;color:var(--ink);font-size:14.5px;line-height:1.55}
+#plano .pl-it.open .pl-det{display:block}
+#plano .pl-det dl{display:grid;grid-template-columns:120px 1fr;gap:4px 12px;margin:0 0 6px}
+#plano .pl-det dt{color:var(--muted);font:700 11px/1.9 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+#plano .pl-det dd{margin:0}
+#plano .pl-empty{padding:30px 0;color:var(--muted);text-align:center}
+#plano .pl-side{position:sticky;top:70px;background:#14213D;color:#fff;border-radius:16px;padding:20px 20px 18px}
+#plano .pl-side .lab{font:700 11px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#AEB9D0}
+#plano .pl-big{display:flex;align-items:baseline;gap:6px;margin:10px 0 4px}
+#plano .pl-big b{font-size:58px;line-height:1;font-weight:800}
+#plano .pl-big span{font-size:20px;color:#AEB9D0}
+#plano .pl-side .tag{display:inline-block;background:#E07A2E;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px}
+#plano .stk{display:flex;height:10px;border-radius:6px;overflow:hidden;margin:16px 0 14px;background:#2A3A5C}
+#plano .stk i{display:block;height:100%}
+#plano .pl-kv{display:grid;grid-template-columns:1fr auto;gap:9px 10px;font-size:14px}
+#plano .pl-kv span{color:#D5DCEA;display:flex;align-items:center;gap:8px}
+#plano .pl-kv span i{width:10px;height:10px;border-radius:3px;display:inline-block}
+#plano .pl-kv b{font:700 14px/1.4 ui-monospace,monospace;text-align:right}
+#plano .pl-next{margin-top:18px;border-top:1px solid #2E3F63;padding-top:14px}
+#plano .pl-next ol{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}
+#plano .pl-next li{display:grid;grid-template-columns:54px 1fr;gap:8px;font-size:13.5px;line-height:1.35;color:#E6EBF5}
+#plano .pl-next li b{font:700 13px/1.35 ui-monospace,monospace;color:#F2A365}
+#plano .pl-next li.late b{color:#FF8A7A}
+#plano .pl-leg{display:flex;flex-wrap:wrap;gap:8px 16px;margin:14px 0 0;color:var(--muted);font-size:12.5px}
+#plano .pl-leg span{display:inline-flex;align-items:center;gap:6px}
+#plano .pl-leg i{display:inline-block;width:22px;height:10px;border-radius:5px;background:#64748B}
+#plano .pl-leg i.fazer{background:transparent;border:2px solid #64748B}
+#plano .pl-leg i.and{background:repeating-linear-gradient(45deg,#64748B 0 5px,#B9C2CF 5px 10px)}
+#plano .pl-leg i.late{background:transparent;border:2px solid #C81E1E}
+#plano .pl-foot{margin-top:16px;color:var(--muted);font-size:13px}
+@media (max-width:980px){#plano .pl-grid{grid-template-columns:1fr}#plano .pl-side{position:static;order:-1}}
+@media (max-width:720px){#plano .pl-axis{display:none}#plano .pl-row{grid-template-columns:1fr;gap:6px}#plano .pl-r{padding-left:30px}#plano .bar-tl{margin-left:30px}#plano .pl-det{padding-left:30px}#plano .pl-det dl{grid-template-columns:1fr}}
 </style><style id="tema-teal">
 #deck .stage{background:#1F6F80;border-color:#1F6F80}
 #deck .slide{background:#1F6F80;border-radius:18px}
@@ -1119,6 +1203,7 @@ dialog.xd::backdrop{background:rgba(10,20,28,.55)}
 <nav class="topnav" aria-label="Seções"><div class="topnav-in">
   <span class="brand">Saída do MXM</span>
   <button type="button" class="tab" role="tab" id="tab-apresentacao" aria-controls="apresentacao" aria-selected="true">Apresentação semanal</button>
+  <button type="button" class="tab" role="tab" id="tab-plano" aria-controls="plano" aria-selected="false">Plano de ação</button>
   <button type="button" class="tab" role="tab" id="tab-mapa" aria-controls="mapa" aria-selected="false">Mapa de riscos</button>
   <button type="button" class="tab" role="tab" id="tab-reunioes" aria-controls="reunioes" aria-selected="false">Reuniões</button>
   <button type="button" class="tab" role="tab" id="tab-cronograma" aria-controls="cronograma" aria-selected="false">Cronograma</button>
@@ -1143,6 +1228,27 @@ dialog.xd::backdrop{background:rgba(10,20,28,.55)}
   <p class="swipe-hint">Deslize o dedo para os lados para passar os slides.</p>
   <p class="map-foot hint-keys">Use as setas do teclado para navegar. No modo apresentação, Esc sai da tela cheia.</p>
 </section>
+</div>
+<div class="view" id="plano" hidden>
+<div class="pl-wrap">
+<span class="pl-eb">Plano de ação · idg</span>
+<h1>Plano de ação <b>da operação assistida</b></h1>
+<p class="pl-lede">O que o idg precisa fazer para a virada de 04/01 e durante a operação assistida, com responsável e prazo. Reúne os encaminhamentos do comitê de 17/12, da reunião de diretoria de 21/12 e do e-mail de Suprimentos de 22/12. Toque numa ação para ver o detalhe.</p>
+<div class="pl-grid">
+<section class="pl-card" aria-label="Ações">
+<div class="pl-ctl">
+<div><span class="pl-lab" id="pl-l1">Frente</span><div class="seg" role="group" aria-labelledby="pl-l1" id="pl-f"></div></div>
+<div><span class="pl-lab" id="pl-l2">Situação</span><div class="seg" role="group" aria-labelledby="pl-l2" id="pl-s"></div></div>
+<div><span class="pl-lab" id="pl-l3">Período</span><div class="seg" role="group" aria-labelledby="pl-l3" id="pl-p"></div></div>
+</div>
+<div class="pl-axis" aria-hidden="true"><span class="ax-h">Ação</span><span class="ax-h">Responsável</span><div class="pl-ax2" id="pl-ax"></div></div>
+<div id="pl-list"></div>
+<div class="pl-leg" aria-hidden="true"><span><i class="fazer"></i>A fazer</span><span><i class="and"></i>Em andamento</span><span><i></i>Concluída</span><span><i class="late"></i>Prazo vencido</span><span style="color:#E07A2E;font-weight:700">│ hoje</span><span style="font-weight:700">┆ go-live 04/01</span></div>
+</section>
+<aside class="pl-side" aria-label="Resumo" id="pl-side"></aside>
+</div>
+<p class="pl-foot">Fontes: comitê de transição de 17/12, reunião de diretoria de 21/12, e-mails de 16/12 e 21/12 e e-mail da gerência de Suprimentos de 22/12/2026. A situação de cada ação é atualizada à medida que chegam as confirmações.</p>
+</div>
 </div>
 <div class="view" id="mapa" hidden>
 <section class="map" aria-label="Mapa de riscos">
@@ -2279,7 +2385,7 @@ sc.querySelectorAll('[data-rk]').forEach(function(el){el.hidden=!(f==='all'||el.
 </div>
 <script>
 (function(){
-  var names=['apresentacao','mapa','reunioes','cronograma','contrato','totvs','licencas'];
+  var names=['apresentacao','plano','mapa','reunioes','cronograma','contrato','totvs','licencas'];
   function $(id){return document.getElementById(id);}
   function setHash(h){try{history.replaceState(null,'','#'+h);}catch(e){}}
   var current='apresentacao';
@@ -2463,6 +2569,75 @@ dlg.addEventListener('keydown',e=>{if(e.key!=='Escape')e.stopPropagation();});
    if(first){ var tl=document.querySelector('[role=tablist]'), bar=tl?(tl.closest('header,nav')||tl):null, off=bar?bar.getBoundingClientRect().height+12:80; window.scrollTo(0, first.getBoundingClientRect().top+window.scrollY-off); } else { window.scrollTo(0,0); }
   },60);
  }); });
+})();
+</script>
+<script id="plano-js">
+(function(){
+var FR=[["sup", "Suprimentos e contratos", "#C2410C"], ["orc", "Orçamento", "#1D4ED8"], ["mxm", "Saída do MXM", "#0D7A73"], ["sup2", "Suporte e acessos", "#7C3AED"], ["tre", "Treinamento", "#B7791F"], ["fol", "Folha e ponto", "#BE185D"], ["gov", "Governança", "#475569"]], D=[{"f": "sup", "t": "Corrigir o cálculo das propostas com e sem imposto na equalização das cotações", "r": "Leandro (Keycorp)", "i": "2026-12-23", "p": "2026-12-30", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "go", "n": "A equalização apresentou inconsistência no teste de 21/12. É erro, não ajuste: precisa estar corrigido antes da virada."}, {"f": "sup", "t": "Carregar no Protheus os contratos vigentes", "r": "Leandro (Keycorp), com Andrea", "i": "2026-12-23", "p": "2026-12-31", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "go", "n": "Sem os contratos vigentes carregados, não há medição nem pagamento em janeiro."}, {"f": "sup", "t": "Definir o fluxo das medições de contratos e o envio do pedido ao fornecedor", "r": "Andrea e Leandro (Keycorp)", "i": "2026-12-23", "p": "2026-12-30", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "go", "n": "No MXM era um pedido por contrato; no Protheus é uma medição e um pedido por parcela. Cerca de 80% das compras são contratos, o que aumenta o trabalho dos requisitantes. O pedido é gerado após a aprovação da medição: falta definir como ele chega ao fornecedor com os dados para a nota fiscal."}, {"f": "sup", "t": "Garantir no PDF do pedido as informações obrigatórias para a nota fiscal", "r": "Leandro (Keycorp)", "i": "2026-12-23", "p": "2026-12-30", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "go", "n": ""}, {"f": "sup", "t": "Definir o processo de compra da Loja MDA, com entrada em estoque", "r": "Andrea e Leandro (Keycorp)", "i": "2026-12-23", "p": "2026-12-31", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "go", "n": ""}, {"f": "sup", "t": "Definir quem libera o acesso aos contratos no módulo Gestão de Contratos", "r": "Luiz Lima (TI) e Luiz Moura", "i": "2026-12-23", "p": "2026-12-30", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "go", "n": "Hoje o acesso é do requisitante."}, {"f": "sup", "t": "Definir a espécie de documento a usar em cada caso na inclusão da pré-nota", "r": "Leandro (Keycorp), com o Fiscal", "i": "2026-12-23", "p": "2026-12-31", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "go", "n": ""}, {"f": "sup", "t": "Definir a natureza financeira dos contratos e quem a classifica", "r": "Leandro (Keycorp), com Financeiro e Contabilidade", "i": "2026-12-23", "p": "2026-12-31", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "go", "n": "Campo obrigatório no Protheus para gerar títulos provisórios e tributos como PIS e COFINS."}, {"f": "sup", "t": "Separar os ajustes pedidos entre \"antes de 04/01\" e \"segunda onda\"", "r": "Andrea e Leandro (Keycorp)", "i": "2026-12-23", "p": "2026-12-29", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "go", "n": "Ajustes: especificação técnica por item (campo Justificativa vira Descrição ou Especificação) levada ao pedido; devolução da solicitação em todos os tipos de compra; PDF da solicitação no padrão do MXM; PDF da solicitação e do pedido no menu de outras ações; filtro por status, não só por cor."}, {"f": "sup", "t": "Levar ao grupo de governança a revisão de Compras antes das alçadas", "r": "Sergio", "i": "2026-12-23", "p": "2027-01-07", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "go", "n": "A gerência ou coordenação de Compras revisaria o pedido antes da aprovação das alçadas. É uma mudança de fluxo: passa pelo grupo de governança, às quintas."}, {"f": "sup", "t": "Demonstrar a geração de vários pedidos a partir de uma cotação", "r": "Leandro (Keycorp)", "i": "2027-01-04", "p": "2027-01-15", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "oa", "n": "Exemplo: cotação de 8 itens comprada de 3 fornecedores."}, {"f": "sup", "t": "Treinamento de Ativo Fixo com a equipe de Patrimônio", "r": "Leandro (Keycorp)", "i": "2027-01-04", "p": "2027-01-15", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "oa", "n": "A ficha do ativo nasce na classificação fiscal; etiquetagem e depreciação ficam no módulo de Ativo Fixo."}, {"f": "sup", "t": "Permitir que o fornecedor envie anexos na cotação", "r": "Leandro (Keycorp)", "i": "2027-03-01", "p": "2027-03-31", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "onda2", "n": "Até lá, o comprador registra as propostas manualmente."}, {"f": "orc", "t": "Confirmar se o contrato plurianual compromete o valor total ou só a parcela do ano", "r": "Leandro (Keycorp) e Alexandra", "i": "2026-12-23", "p": "2026-12-30", "s": "fazer", "o": "E-mail de Suprimentos, 22/12", "fa": "go", "n": "Afeta o que foi dito à diretoria sobre contratos plurianuais."}, {"f": "orc", "t": "Alocar no orçamento o custo do suporte da Keycorp e a margem de negociação", "r": "Cristiano e Alexandra", "i": "2026-12-22", "p": "2027-01-08", "s": "fazer", "o": "Diretoria, 21/12", "fa": "go", "n": ""}, {"f": "mxm", "t": "Reunião técnica com a MXM: acesso à base pelas APIs e licenças", "r": "Luiz Lima e Leandro (Keycorp)", "i": "2026-12-22", "p": "2026-12-22", "s": "and", "o": "Diretoria, 21/12", "fa": "go", "n": ""}, {"f": "mxm", "t": "Formalizar com a MXM a redução para 30 licenças Full", "r": "Luiz Lima (TI), com Compras", "i": "2026-12-16", "p": "2026-12-31", "s": "and", "o": "E-mail de 16/12", "fa": "go", "n": "Pedida em 16/12, de R$ 45.811,51 para R$ 10.869,60 por mês."}, {"f": "mxm", "t": "Enviar à Dani a lista dos pontos focais das 30 licenças", "r": "Nicole", "i": "2026-12-22", "p": "2026-12-30", "s": "fazer", "o": "Diretoria, 21/12", "fa": "go", "n": "Para conferir os acessos do time de São Paulo."}, {"f": "mxm", "t": "Acompanhar o uso das 30 licenças e avaliar quantas são necessárias", "r": "Nicole", "i": "2027-01-04", "p": "2027-02-26", "s": "fazer", "o": "Diretoria, 21/12", "fa": "oa", "n": "Licença sem uso por 30 a 60 dias é cortada ou remanejada. Primeira avaliação no fim de janeiro."}, {"f": "mxm", "t": "Mapear o que auditorias e prestações de contas exigem e o que dá para exportar", "r": "", "i": "2027-01-04", "p": "2027-03-31", "s": "fazer", "o": "Diretoria, 21/12", "fa": "oa", "n": "Se não cobrir 100%, estudar manter um número bem reduzido de licenças depois de junho."}, {"f": "mxm", "t": "Garantir as consultas ao MXM das prestações de contas de São Paulo", "r": "", "i": "2027-01-04", "p": "2027-03-30", "s": "fazer", "o": "Diretoria, 21/12", "fa": "oa", "n": "Entregas em 01/03 e 30/03."}, {"f": "mxm", "t": "Exportar o máximo pelos relatórios dinâmicos do MXM (planilha e PDF)", "r": "", "i": "2027-01-04", "p": "2027-06-30", "s": "fazer", "o": "Diretoria, 21/12", "fa": "oa", "n": ""}, {"f": "mxm", "t": "Definir o mecanismo seguro de consulta a 5 anos de histórico, com o rastro das aprovações", "r": "", "i": "2027-01-04", "p": "2027-06-30", "s": "fazer", "o": "Diretoria, 21/12", "fa": "oa", "n": "Para auditorias e prestação de contas depois do desligamento do MXM."}, {"f": "mxm", "t": "Projetar a economia de 2027 comparando TOTVS e MXM", "r": "Sergio", "i": "2027-01-04", "p": "2027-01-15", "s": "fazer", "o": "Diretoria, 21/12", "fa": "oa", "n": ""}, {"f": "sup2", "t": "Definir o fluxo do suporte e o papel do nível 3", "r": "Nicole, Carlos (Keycorp) e Luiz Lima", "i": "2026-12-22", "p": "2026-12-22", "s": "and", "o": "Comitê, 17/12", "fa": "go", "n": "Chamados no GLPI do idg, com cópia para o e-mail de suporte da Keycorp."}, {"f": "sup2", "t": "Descrever como funciona o suporte a partir de 04/01", "r": "Luiz Lima e Leandro (Keycorp)", "i": "2026-12-21", "p": "2026-12-23", "s": "and", "o": "E-mail de 21/12", "fa": "go", "n": "Passo a passo do GLPI, dias presenciais da Keycorp, encaminhamento ao Luiz Moura e unidades fora do Rio."}, {"f": "sup2", "t": "Comunicar a todo o idg como funciona o suporte", "r": "Isabella", "i": "2026-12-24", "p": "2027-01-04", "s": "fazer", "o": "E-mail de 21/12", "fa": "go", "n": ""}, {"f": "sup2", "t": "Assinar o contrato de suporte com a Keycorp", "r": "Compras e Jurídico", "i": "2026-12-16", "p": "2026-12-31", "s": "and", "o": "E-mail de 16/12", "fa": "go", "n": "Opção 04: 150 h por mês, presencial 2 vezes por semana, 12 meses."}, {"f": "sup2", "t": "Montar o guia interativo de acesso ao Protheus", "r": "Nicole, com Sergio", "i": "2026-12-17", "p": "2026-12-31", "s": "and", "o": "Comitê, 17/12", "fa": "go", "n": "Envio aos usuários só em 04/01."}, {"f": "sup2", "t": "Corrigir o de-para de usuários e logins", "r": "Myllena", "i": "2026-12-17", "p": "2026-12-23", "s": "and", "o": "Comitê, 17/12", "fa": "go", "n": ""}, {"f": "sup2", "t": "Definir e comunicar o novo escopo do analista de processos", "r": "Sergio", "i": "2026-12-22", "p": "2027-01-04", "s": "fazer", "o": "Diretoria, 21/12", "fa": "go", "n": "Deixa de ser help desk e fica com processos, fluxos e alçadas."}, {"f": "sup2", "t": "Avaliar a TI do idg como primeiro nível (cadastros e acessos)", "r": "Sergio", "i": "2027-01-04", "p": "2027-01-15", "s": "fazer", "o": "Diretoria, 21/12", "fa": "oa", "n": ""}, {"f": "tre", "t": "Definir a agenda do treinamento dos diretores (enquete, 2 grupos)", "r": "Sergio, com Isabella", "i": "2026-12-22", "p": "2026-12-30", "s": "fazer", "o": "Diretoria, 21/12", "fa": "go", "n": "Turmas no início e em meados de janeiro."}, {"f": "tre", "t": "Treinamento dos diretores no Protheus", "r": "Leandro (Keycorp)", "i": "2027-01-05", "p": "2027-01-22", "s": "fazer", "o": "Diretoria, 21/12", "fa": "oa", "n": ""}, {"f": "tre", "t": "Consolidar a avaliação de reação dos treinamentos e compartilhar com a Keycorp", "r": "Isabella", "i": "2026-12-21", "p": "2026-12-24", "s": "and", "o": "Diretoria, 21/12", "fa": "go", "n": ""}, {"f": "fol", "t": "Refinos e carga do ponto eletrônico com a base apurada com a MCS", "r": "Carlos (Keycorp)", "i": "2026-12-21", "p": "2026-12-24", "s": "and", "o": "Diretoria, 21/12", "fa": "go", "n": ""}, {"f": "fol", "t": "Folha efetivamente no Protheus", "r": "Carlos (Keycorp) e Isa", "i": "2026-12-21", "p": "2027-01-15", "s": "and", "o": "Comitê, 17/12", "fa": "oa", "n": "A MCS fica só como consultoria de apoio na transição."}, {"f": "gov", "t": "Centralizar com Luiz Lima e Sergio os pedidos que aumentam custo", "r": "Luiz Lima e Sergio", "i": "2026-12-21", "p": "2027-03-31", "s": "and", "o": "Diretoria, 21/12", "fa": "oa", "n": "Novas licenças e qualquer pedido com custo precisam de autorização prévia."}, {"f": "gov", "t": "Avaliar os pedidos de melhoria no grupo de governança, às quintas", "r": "Sergio", "i": "2027-01-07", "p": "2027-03-31", "s": "fazer", "o": "Diretoria, 21/12", "fa": "oa", "n": ""}, {"f": "gov", "t": "Entender por que os compradores não participaram das reuniões de escuta", "r": "", "i": "2027-01-04", "p": "2027-01-29", "s": "fazer", "o": "Diretoria, 21/12", "fa": "oa", "n": ""}, {"f": "gov", "t": "Consolidar as melhorias do Protheus para o conselho", "r": "Sergio", "i": "2027-01-04", "p": "2027-01-29", "s": "fazer", "o": "Diretoria, 21/12", "fa": "oa", "n": ""}, {"f": "gov", "t": "Verificar a solução de inteligência artificial da TOTVS", "r": "Luiz Lima", "i": "2026-12-21", "p": "2027-01-08", "s": "and", "o": "Diretoria, 21/12", "fa": "oa", "n": ""}, {"f": "gov", "t": "Segunda onda de ajustes", "r": "Leandro (Keycorp)", "i": "2027-03-01", "p": "2027-03-31", "s": "fazer", "o": "Comitê, 15/12", "fa": "onda2", "n": "Ajustes pedidos depois do modelo fechado em 15/12."}, {"f": "gov", "t": "Revisitar os POPs do idg depois da estabilização", "r": "", "i": "2027-04-01", "p": "2027-04-30", "s": "fazer", "o": "Diretoria, 21/12", "fa": "onda2", "n": "Sem mudar as políticas institucionais."}];
+var FC={};FR.forEach(function(f){FC[f[0]]=f;});
+var st={f:'all',s:'all',p:'2m'};
+var PER={'go':['2026-12-14','2027-01-11','Até o go-live'],'2m':['2026-12-14','2027-02-15','2 meses'],'6m':['2026-12-14','2027-07-05','6 meses']};
+function dt(x){var a=x.split('-');return new Date(+a[0],+a[1]-1,+a[2]);}
+var T0=new Date();T0.setHours(0,0,0,0);
+var GL=dt('2027-01-04');
+function fd(x){var d=dt(x);return ('0'+d.getDate()).slice(-2)+'/'+('0'+(d.getMonth()+1)).slice(-2);}
+function late(t){return t.s!=='ok'&&dt(t.p)<T0;}
+function cat(t){if(t.s==='ok')return 'ok';if(late(t))return 'late';if(!t.r)return 'none';return t.s==='and'?'and':'fazer';}
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function seg(id,opts,key){var el=document.getElementById(id);el.innerHTML=opts.map(function(o){return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(st[key]===o[0])+'">'+o[1]+'</button>';}).join('');
+ el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;st[key]=b.getAttribute('data-v');[].forEach.call(el.children,function(c){c.setAttribute('aria-pressed',c===b);});render();});}
+seg('pl-f',[['all','Todas']].concat(FR.map(function(f){return [f[0],f[1]];})),'f');
+seg('pl-s',[['all','Todas'],['open','Abertas'],['go','Antes do go-live'],['late','Vencidas'],['none','Sem responsável'],['ok','Concluídas']],'s');
+seg('pl-p',[['go','Até o go-live'],['2m','2 meses'],['6m','6 meses']],'p');
+function pos(d,a,b){return Math.max(0,Math.min(100,(d-a)/(b-a)*100));}
+function axis(a,b){var h='',d=new Date(a);var days=(b-a)/864e5;var step=days<40?7:(days<130?14:30);
+ for(var x=new Date(a);x<=b;x.setDate(x.getDate()+step)){h+='<span class="pl-mk" style="left:'+pos(x,a,b)+'%"><span>'+('0'+x.getDate()).slice(-2)+'/'+('0'+(x.getMonth()+1)).slice(-2)+'</span></span>';}
+ if(T0>=a&&T0<=b)h+='<span class="pl-today" style="left:'+pos(T0,a,b)+'%"><b>hoje</b></span>';
+ h+='<span class="pl-gl" style="left:'+pos(GL,a,b)+'%"><b>go-live</b></span>';
+ return {h:h,wk:(7/days*100)+'%'};}
+function render(){
+ var a=dt(PER[st.p][0]),b=dt(PER[st.p][1]);var ax=axis(a,b);document.getElementById('pl-ax').innerHTML=ax.h;
+ var L=D.filter(function(t){
+  if(st.f!=='all'&&t.f!==st.f)return false;
+  var c=cat(t);
+  if(st.s==='open'&&t.s==='ok')return false;
+  if(st.s==='go'&&(t.fa!=='go'||t.s==='ok'))return false;
+  if(st.s==='late'&&c!=='late')return false;
+  if(st.s==='none'&&t.r)return false;
+  if(st.s==='ok'&&t.s!=='ok')return false;
+  return true;});
+ var h='';
+ FR.forEach(function(f){var g=L.filter(function(t){return t.f===f[0];});if(!g.length)return;
+  h+='<div class="pl-grp" style="--fc:'+f[2]+'"><div class="pl-gh">'+f[1]+' <small>'+g.length+(g.length>1?' ações':' ação')+'</small></div>';
+  g.sort(function(x,y){return dt(x.p)-dt(y.p);}).forEach(function(t){
+   var i=D.indexOf(t),c=cat(t),di=dt(t.i),dp=dt(t.p),l=pos(di,a,b),r=pos(new Date(dp.getTime()+864e5),a,b);
+   var cls='bar '+(t.s==='ok'?'ok':(t.s==='and'?'and':'fazer'))+(c==='late'?' late':'')+(di<a?' cut-l':'')+(dp>b?' cut-r':'');
+   var bar=(dp<a||di>b)?'':'<span class="'+cls+'" style="left:'+l+'%;width:calc('+(r-l)+'% )" title="'+fd(t.i)+' a '+fd(t.p)+'"></span>';
+   var pills=(c==='late'?'<span class="pill late">venceu '+fd(t.p)+'</span>':'')+(t.fa==='go'&&t.s!=='ok'?'<span class="pill go">antes do go-live</span>':'');
+   var tl='';if(T0>=a&&T0<=b)tl+='<span class="pl-today" style="left:'+pos(T0,a,b)+'%"></span>';tl+='<span class="pl-gl" style="left:'+pos(GL,a,b)+'%"></span>';
+   var ST={ok:'Concluída',and:'Em andamento',fazer:'A fazer'};
+   h+='<div class="pl-it'+(t.s==='ok'?' done':'')+'" id="pl-'+i+'"><button type="button" class="pl-row" aria-expanded="false" aria-controls="pl-d'+i+'">'+
+    '<span class="pl-t"><span class="ck" aria-hidden="true">'+(t.s==='ok'?'✓':'+')+'</span><span><span class="tx">'+esc(t.t)+'</span>'+pills+'</span></span>'+
+    '<span class="pl-r'+(t.r?'':' none')+'">'+(t.r?esc(t.r):'Sem responsável')+'<small>'+(t.i===t.p?fd(t.p):fd(t.i)+' → '+fd(t.p))+'</small></span>'+
+    '<span class="bar-tl" style="--wk:'+ax.wk+'">'+tl+bar+'</span></button>'+
+    '<div class="pl-det" id="pl-d'+i+'"><dl><dt>Situação</dt><dd>'+ST[t.s]+(c==='late'?', com prazo vencido':'')+'</dd><dt>Prazo</dt><dd>'+fd(t.p)+'/'+t.p.slice(0,4)+'</dd><dt>Fase</dt><dd>'+({go:'Antes do go-live',oa:'Operação assistida',onda2:'Segunda onda'})[t.fa]+'</dd><dt>Origem</dt><dd>'+esc(t.o)+'</dd>'+(t.n?'<dt>Detalhe</dt><dd>'+esc(t.n)+'</dd>':'')+'</dl></div></div>';
+  });h+='</div>';});
+ document.getElementById('pl-list').innerHTML=h||'<p class="pl-empty">Nenhuma ação com esse filtro.</p>';
+ side(L);}
+function side(L){
+ var n={ok:0,and:0,fazer:0,late:0,none:0};L.forEach(function(t){n[cat(t)]++;});
+ var open=L.filter(function(t){return t.s!=='ok';}),tot=L.length||1;
+ var go=open.filter(function(t){return t.fa==='go';}).length;
+ var nx=open.slice().sort(function(x,y){return dt(x.p)-dt(y.p);}).slice(0,5);
+ var col={late:'#EF4444',none:'#F59E0B',and:'#60A5FA',fazer:'#94A3B8',ok:'#34D399'};
+ var dd=Math.round((GL-T0)/864e5);
+ document.getElementById('pl-side').innerHTML='<span class="lab">Resumo do filtro</span><div class="pl-big"><b>'+open.length+'</b><span>abertas de '+L.length+'</span></div>'+
+  '<span class="tag">'+(dd>0?dd+(dd>1?' dias':' dia')+' para o go-live':(dd===0?'Go-live hoje':'Operação assistida'))+'</span>'+
+  '<div class="stk">'+['late','none','and','fazer','ok'].map(function(k){return n[k]?'<i style="width:'+(n[k]/tot*100)+'%;background:'+col[k]+'"></i>':'';}).join('')+'</div>'+
+  '<div class="pl-kv"><span><i style="background:'+col.late+'"></i>Prazo vencido</span><b>'+n.late+'</b><span><i style="background:'+col.none+'"></i>Sem responsável</span><b>'+n.none+'</b><span><i style="background:'+col.and+'"></i>Em andamento</span><b>'+n.and+'</b><span><i style="background:'+col.fazer+'"></i>A fazer</span><b>'+n.fazer+'</b><span><i style="background:'+col.ok+'"></i>Concluídas</span><b>'+n.ok+'</b><span>Abertas antes do go-live</span><b>'+go+'</b></div>'+
+  '<div class="pl-next"><span class="lab">Próximos prazos</span><ol>'+nx.map(function(t){return '<li'+(late(t)?' class="late"':'')+'><b>'+fd(t.p)+'</b><span>'+esc(t.t)+'</span></li>';}).join('')+'</ol></div>';}
+document.getElementById('pl-list').addEventListener('click',function(e){var b=e.target.closest('.pl-row');if(!b)return;var it=b.parentNode;var o=it.classList.toggle('open');b.setAttribute('aria-expanded',o);});
+render();
 })();
 </script>
 </body>
