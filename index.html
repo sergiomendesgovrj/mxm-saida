@@ -1123,7 +1123,21 @@ dialog.xd::backdrop{background:rgba(10,20,28,.55)}
 #plano .pl-grp{margin-top:16px}
 #plano .pl-gh{display:flex;align-items:center;gap:10px;padding:6px 0 6px 10px;border-left:4px solid var(--fc);font:700 12.5px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--fc)}
 #plano .pl-gh small{color:var(--muted);letter-spacing:.06em}
-#plano .pl-it{border-bottom:1px solid var(--line)}
+#plano .pl-it{border-bottom:1px solid var(--line);position:relative}
+#plano .pl-chk{position:absolute;left:-6px;top:5px;width:32px;height:32px;display:grid;place-items:center;background:none;border:0;padding:0;cursor:pointer;z-index:3;font:800 14px/1 inherit;color:#fff}
+#plano .pl-chk::before{content:"";position:absolute;inset:6px;border:2px solid var(--fc);border-radius:6px;background:var(--surface)}
+#plano .pl-chk[aria-checked="true"]::before{background:var(--fc)}
+#plano .pl-chk{isolation:isolate}
+#plano .pl-chk::before{z-index:-1}
+#plano .pl-chk:hover::before{box-shadow:0 0 0 3px color-mix(in srgb,var(--fc) 20%,transparent)}
+#plano .pl-chk:focus-visible{outline:2px solid var(--fc);outline-offset:0;border-radius:8px}
+#plano .pl-t .ck{visibility:hidden}
+#plano .pl-pop{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 14px;margin:0 0 12px 30px;padding:12px;border:2px solid var(--fc);border-radius:12px;background:color-mix(in srgb,var(--fc) 5%,var(--surface))}
+#plano .pl-pop p{margin:0;font-weight:600;flex:1 1 auto;align-self:center}
+#plano .pl-pop label{display:flex;flex-direction:column;gap:4px;font:700 11px/1.2 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+#plano .pl-pop label.obs{flex:1 1 220px}
+#plano .pl-pop input{font:400 15px/1.2 inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);min-height:38px;text-transform:none;letter-spacing:0}
+#plano .pl-pb{display:flex;gap:8px;flex:1 1 100%;justify-content:flex-end}
 #plano .pl-row{width:100%;background:none;border:0;padding:11px 0;text-align:left;cursor:pointer;color:var(--ink);font:inherit}
 #plano .pl-row:hover{background:color-mix(in srgb,var(--fc) 6%,transparent)}
 #plano .pl-row:focus-visible{outline:2px solid var(--fc);outline-offset:2px}
@@ -1244,7 +1258,7 @@ dialog.xd::backdrop{background:rgba(10,20,28,.55)}
 <div class="pl-wrap">
 <span class="pl-eb">Plano de ação · idg</span>
 <h1>Plano de ação <b>da operação assistida</b></h1>
-<p class="pl-lede">O que o idg precisa fazer para a virada de 04/01 e durante a operação assistida, com responsável e prazo. Reúne os encaminhamentos do comitê de 17/12, da reunião de diretoria de 21/12, dos e-mails de Suprimentos de 22 e 23/12 e do treinamento de 23/12. Toque numa ação para ver o detalhe e marcá-la como concluída.</p>
+<p class="pl-lede">O que o idg precisa fazer para a virada de 04/01 e durante a operação assistida, com responsável e prazo. Reúne os encaminhamentos do comitê de 17/12, da reunião de diretoria de 21/12, dos e-mails de Suprimentos de 22 e 23/12 e do treinamento de 23/12. Toque no quadradinho para marcar uma ação como concluída, ou no texto para ver o detalhe.</p>
 <div class="pl-grid">
 <section class="pl-card" aria-label="Ações">
 <div class="pl-ctl">
@@ -2688,7 +2702,11 @@ function axis(a,b){var h='',d=new Date(a);var days=(b-a)/864e5;var step=days<40?
  return {h:h,wk:(7/days*100)+'%'};}
 function conc(t){var m=M[t.k]||{};
  if(S(t)==='ok'){return '<div class="pl-cc done"><p>'+(m.s==='ok'?'Concluída em <b>'+fd(m.d)+'/'+m.d.slice(0,4)+'</b>'+(m.obs?' · '+esc(m.obs):''):'Concluída.')+'</p><button type="button" class="pl-btn ghost" data-act="reopen" data-k="'+t.k+'">Reabrir</button></div>';}
- return '<div class="pl-cc"><label>Concluída em <input type="date" data-f="d" value="'+today()+'"></label><label class="obs">Observação <input type="text" data-f="obs" maxlength="200" placeholder="opcional"></label><button type="button" class="pl-btn" data-act="ok" data-k="'+t.k+'">✓ Marcar como concluída</button></div>';}
+ return '';}
+var POP=null;
+function pop(t){if(POP!==t.k)return '';
+ if(S(t)==='ok')return '<div class="pl-pop" role="group" aria-label="Reabrir tarefa"><p>Reabrir esta tarefa?</p><div class="pl-pb"><button type="button" class="pl-btn ghost" data-act="cancel">Cancelar</button><button type="button" class="pl-btn" data-act="reopen" data-k="'+t.k+'">OK</button></div></div>';
+ return '<div class="pl-pop" role="group" aria-label="Concluir tarefa"><label>Concluída em <input type="date" data-f="d" value="'+today()+'"></label><label class="obs">Observação <input type="text" data-f="obs" maxlength="200" placeholder="opcional"></label><div class="pl-pb"><button type="button" class="pl-btn ghost" data-act="cancel">Cancelar</button><button type="button" class="pl-btn" data-act="ok" data-k="'+t.k+'">OK</button></div></div>';}
 function save(k,v){if(v)M[k]=v;else delete M[k];
  if(MODE==='db'&&DB){var r=DB.doc('conc/'+k);(v?r.set(v):r.delete()).catch(function(){note('Não foi possível salvar. Tente de novo.');});}
  else{try{localStorage.setItem('pl-conc',JSON.stringify(M));}catch(e){}}
@@ -2717,10 +2735,10 @@ function render(){if(document.activeElement&&document.activeElement.closest&&doc
    var pills=(c==='late'?'<span class="pill late">venceu '+fd(t.p)+'</span>':'')+(t.fa==='go'&&S(t)!=='ok'?'<span class="pill go">antes do go-live</span>':'');
    var tl='';if(T0>=a&&T0<=b)tl+='<span class="pl-today" style="left:'+pos(T0,a,b)+'%"></span>';tl+='<span class="pl-gl" style="left:'+pos(GL,a,b)+'%"></span>';
    var ST={ok:'Concluída',and:'Em andamento',fazer:'A fazer'};
-   h+='<div class="pl-it'+(S(t)==='ok'?' done':'')+(OPEN[t.k]?' open':'')+'" id="pl-'+i+'" data-k="'+t.k+'"><button type="button" class="pl-row" aria-expanded="false" aria-controls="pl-d'+i+'">'+
-    '<span class="pl-t"><span class="ck" aria-hidden="true">'+(S(t)==='ok'?'✓':'+')+'</span><span><span class="tx">'+esc(t.t)+'</span>'+pills+'</span></span>'+
+   h+='<div class="pl-it'+(S(t)==='ok'?' done':'')+(OPEN[t.k]?' open':'')+'" id="pl-'+i+'" data-k="'+t.k+'"><button type="button" class="pl-chk" data-act="chk" data-k="'+t.k+'" role="checkbox" aria-checked="'+(S(t)==='ok')+'" aria-label="'+(S(t)==='ok'?'Reabrir: ':'Marcar como concluída: ')+esc(t.t)+'">'+(S(t)==='ok'?'✓':'')+'</button><button type="button" class="pl-row" aria-expanded="'+(OPEN[t.k]?'true':'false')+'" aria-controls="pl-d'+i+'">'+
+    '<span class="pl-t"><span class="ck" aria-hidden="true"></span><span><span class="tx">'+esc(t.t)+'</span>'+pills+'</span></span>'+
     '<span class="pl-r'+(t.r?'':' none')+'">'+(t.r?esc(t.r):'Sem responsável')+'<small>'+(t.i===t.p?fd(t.p):fd(t.i)+' → '+fd(t.p))+'</small></span>'+
-    '<span class="bar-tl" style="--wk:'+ax.wk+'">'+tl+bar+'</span></button>'+
+    '<span class="bar-tl" style="--wk:'+ax.wk+'">'+tl+bar+'</span></button>'+pop(t)+
     '<div class="pl-det" id="pl-d'+i+'"><dl><dt>Situação</dt><dd>'+ST[S(t)]+(c==='late'?', com prazo vencido':'')+'</dd><dt>Prazo</dt><dd>'+fd(t.p)+'/'+t.p.slice(0,4)+'</dd><dt>Fase</dt><dd>'+({go:'Antes do go-live',oa:'Operação assistida',onda2:'Segunda onda'})[t.fa]+'</dd><dt>Origem</dt><dd>'+esc(t.o)+'</dd>'+(t.n?'<dt>Detalhe</dt><dd>'+esc(t.n)+'</dd>':'')+'</dl>'+conc(t)+'</div></div>';
   });h+='</div>';});
  document.getElementById('pl-list').innerHTML=h||'<p class="pl-empty">Nenhuma ação com esse filtro.</p>';
@@ -2739,15 +2757,18 @@ function side(L){
   '<div class="pl-next"><span class="lab">Próximos prazos</span><ol>'+nx.map(function(t){return '<li'+(late(t)?' class="late"':'')+'><b>'+fd(t.p)+'</b><span>'+esc(t.t)+'</span></li>';}).join('')+'</ol></div>';}
 document.getElementById('pl-list').addEventListener('click',function(e){
  var ac=e.target.closest('[data-act]');
- if(ac){var k=ac.getAttribute('data-k');
-  if(ac.getAttribute('data-act')==='ok'){var box=ac.parentNode;var d=box.querySelector('[data-f=d]').value||today();var o=box.querySelector('[data-f=obs]').value.trim();document.activeElement.blur();save(k,{s:'ok',d:d,obs:o});}
+ if(ac&&ac.getAttribute('data-act')==='chk'){var kk=ac.getAttribute('data-k');POP=(POP===kk?null:kk);if(document.activeElement)document.activeElement.blur();render();var pp=document.querySelector('#pl-list .pl-pop input[data-f=obs],#pl-list .pl-pop [data-act=reopen]');if(pp)pp.focus();return;}
+ if(ac&&ac.getAttribute('data-act')==='cancel'){POP=null;if(document.activeElement)document.activeElement.blur();render();return;}
+ if(ac){var k=ac.getAttribute('data-k');POP=null;
+  if(ac.getAttribute('data-act')==='ok'){var box=ac.closest('.pl-pop')||ac.parentNode;var d=box.querySelector('[data-f=d]').value||today();var o=box.querySelector('[data-f=obs]').value.trim();document.activeElement.blur();save(k,{s:'ok',d:d,obs:o});}
   else{document.activeElement.blur();var base=D.filter(function(t){return t.k===k;})[0];save(k,base&&base.s==='ok'?{s:'reopen'}:null);}
   return;}
  var b=e.target.closest('.pl-row');if(!b)return;var it=b.parentNode;var o=it.classList.toggle('open');b.setAttribute('aria-expanded',o);if(o)OPEN[it.getAttribute('data-k')]=1;else delete OPEN[it.getAttribute('data-k')];});
 document.getElementById('pl-list').addEventListener('focusout',function(){setTimeout(function(){if(PEND)render();},50);});
-note('As marcações ficam salvas só neste navegador.');
+document.getElementById('pl-list').addEventListener('keydown',function(e){if(e.key==='Escape'&&POP){POP=null;e.target.blur();render();}if(e.key==='Enter'&&e.target.matches('.pl-pop input')){e.preventDefault();var b=e.target.closest('.pl-pop').querySelector('[data-act=ok]');if(b)b.click();}});
+note('Toque no quadradinho para marcar como concluída. As marcações ficam salvas só neste navegador.');
 if(window.claude&&typeof window.claude.use==='function'){window.claude.use('db').then(function(db){if(!db)return;DB=db;
- db.collection('conc').onSnapshot(function(q){var N={};q.docs.forEach(function(d){N[d.id]=d.data();});M=N;MODE='db';note('As marcações ficam salvas no artefato e valem para todos que o abrem.');render();},function(){});
+ db.collection('conc').onSnapshot(function(q){var N={};q.docs.forEach(function(d){N[d.id]=d.data();});M=N;MODE='db';note('Toque no quadradinho para marcar como concluída. As marcações ficam salvas no artefato e valem para todos que o abrem.');render();},function(){});
 }).catch(function(){});}
 render();
 })();
