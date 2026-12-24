@@ -2706,7 +2706,7 @@ function conc(t){var m=M[t.k]||{};
 var POP=null;
 function pop(t){if(POP!==t.k)return '';
  if(S(t)==='ok')return '<div class="pl-pop" role="group" aria-label="Reabrir tarefa"><p>Reabrir esta tarefa?</p><div class="pl-pb"><button type="button" class="pl-btn ghost" data-act="cancel">Cancelar</button><button type="button" class="pl-btn" data-act="reopen" data-k="'+t.k+'">OK</button></div></div>';
- return '<div class="pl-pop" role="group" aria-label="Concluir tarefa"><label>Concluída em <input type="date" data-f="d" value="'+today()+'"></label><label class="obs">Observação <input type="text" data-f="obs" maxlength="200" placeholder="opcional"></label><div class="pl-pb"><button type="button" class="pl-btn ghost" data-act="cancel">Cancelar</button><button type="button" class="pl-btn" data-act="ok" data-k="'+t.k+'">OK</button></div></div>';}
+ return '<div class="pl-pop" role="group" aria-label="Concluir tarefa"><label>Concluída em <input type="date" data-f="d" value="'+today()+'"></label><label class="obs">Observação <input type="text" data-f="obs" maxlength="1000" placeholder="opcional"></label><div class="pl-pb"><button type="button" class="pl-btn ghost" data-act="cancel">Cancelar</button><button type="button" class="pl-btn" data-act="ok" data-k="'+t.k+'">OK</button></div></div>';}
 function save(k,v){if(v)M[k]=v;else delete M[k];
  if(MODE==='db'&&DB){var r=DB.doc('conc/'+k);(v?r.set(v):r.delete()).catch(function(){note('Não foi possível salvar. Tente de novo.');});}
  else{try{localStorage.setItem('pl-conc',JSON.stringify(M));}catch(e){}}
