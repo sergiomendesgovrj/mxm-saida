@@ -1278,7 +1278,8 @@ sc.querySelectorAll('[data-rk]').forEach(function(el){el.hidden=!(f==='all'||el.
 <div class="view" id="reunioes" hidden>
 <div class="meet-bar"><div class="meet-in">
   <span class="meet-lab">Reunião</span>
-  <button type="button" class="meet-btn" data-meet="m2112" aria-pressed="true">21/12/2026 · Reunião de diretoria</button>
+  <button type="button" class="meet-btn" data-meet="m2312" aria-pressed="true">23/12/2026 · Treinamento Protheus</button>
+  <button type="button" class="meet-btn" data-meet="m2112" aria-pressed="false">21/12/2026 · Reunião de diretoria</button>
   <button type="button" class="meet-btn" data-meet="m1712" aria-pressed="false">17/12/2026 · Grupo de transição</button>
   <button type="button" class="meet-btn" data-meet="m1012s" aria-pressed="false">10/12/2026 · Proposta de suporte Keycorp</button>
   <button type="button" class="meet-btn" data-meet="m1012" aria-pressed="false">10/12/2026 · Grupo de transição</button>
@@ -1288,7 +1289,81 @@ sc.querySelectorAll('[data-rk]').forEach(function(el){el.hidden=!(f==='all'||el.
   <button type="button" class="meet-btn" data-meet="m1911" aria-pressed="false">19/11/2026 · 2º ponto de controle</button>
   <button type="button" class="meet-btn" data-meet="m1211" aria-pressed="false">12/11/2026 · 1ª reunião</button>
 </div></div>
-<div class="meeting" id="m2112">
+<div class="meeting" id="m2312">
+<div class="wrap">
+<header>
+  <span class="eyebrow">IDG · Reunião extraordinária</span>
+  <h1>Treinamento Protheus · 23/12/2026</h1>
+  <p class="lede">Nivelamento de gerentes e coordenadores sobre a transição, seguido de treinamento prático na homologação.</p>
+  <div class="meta"><span>Reunião de 23/12/2026</span><span>Base: anotações automáticas do Gemini</span></div>
+</header>
+<section class="facts" aria-label="Números citados na reunião">
+  <div class="fact"><b>04/01/2027</b><span>go-live confirmado</span></div>
+  <div class="fact"><b>85–86%</b><span>da implantação concluída</span></div>
+  <div class="fact"><b>08/01</b><span>treinamento dos diretores, 10h–12h</span></div>
+  <div class="fact"><b>30/06/2027</b><span>fim do MXM</span></div>
+</section>
+<section class="summary" aria-label="Resumo">
+  <h2>Em resumo</h2>
+  <ul>
+    <li>Go-live confirmado em <strong>04/01</strong>; o MXM sai dos lançamentos diários nesse dia.</li>
+    <li>A MCS ganhou acesso aos módulos Fiscal e Contábil, por decisão do Sergio na reunião.</li>
+    <li>Suporte: níveis 1 e 2 com a Keycorp, nível 3 com Luiz Moura e a equipe da Nicole; presencial às terças no Museu do Amanhã e às quintas na sede.</li>
+    <li>Treinamento dos diretores marcado para <strong>08/01, das 10h às 12h</strong>.</li>
+    <li>O teste na homologação mostrou ajustes na consulta de orçamento, na tela de solicitação e em perfis; nova rodada na segunda, 28/12.</li>
+  </ul>
+</section>
+<div class="toolbar">
+  <p>Toque no <strong>+</strong> para abrir cada seção.</p>
+  <button type="button" class="toggleAll" data-scope="m2312" aria-pressed="false">Abrir tudo</button>
+</div>
+<div class="sections">
+<details class="sec" id="r23-reuniao">
+  <summary><span class="num">01</span><span class="st"><h2>A reunião</h2><small>Nivelamento de gerentes e coordenadores</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><p>O Sergio convocou esta reunião extraordinária, gravada, depois de perceber que vários gerentes do idg não conheciam o andamento da transição, já apresentada à diretoria. A primeira meia hora nivelou as informações; depois a Keycorp conduziu um treinamento prático na base de homologação.</p><p><strong>Participantes:</strong> Sergio Mendes, Tatiana Paulino de Azevedo, Ana Helena Nacif da Costa, Marcela Domingos, Claire Beatriz Muniz, Vitor Garcez de Oliveira, Amarílis Lage de Macedo, Rogerio Lessa, Luiz Lima, Ana Paula Maia, Nicole Pettersen e Alexandra Taboni. Pela Keycorp: Leandro Paschoal, Carlos Felix Almeida, Luis Henrique Silva Ribeiro e Marcos Vinicius Almeida.</p></div>
+</details>
+<details class="sec" id="r23-status">
+  <summary><span class="num">02</span><span class="st"><h2>Protheus: status</h2><small>85% a 86% concluído</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li>O projeto está entre <strong>85% e 86%</strong>, em 6 fases. Dos 16 módulos, 12 passam de 89%.</li><li>A operação assistida vai de dezembro a fevereiro, porque inclui as obrigações acessórias, os SPEDs e o primeiro fechamento mensal (janeiro, fechado em fevereiro).</li><li>O Sergio reforçou: em <strong>04/01</strong> o Protheus entra e o MXM deixa de ser usado nos lançamentos do dia a dia.</li><li><strong>Compras:</strong> 90%, faltam ajustes de layout de impressão pedidos pela Andrea.</li><li><strong>Ativo fixo:</strong> 100% previsto até 14/01. Difere do patrimônio do MXM: trata cálculo contábil, depreciação e destinação fiscal das compras.</li><li><strong>Estoque:</strong> depende das importações vindas das lojas.</li></ul></div>
+</details>
+<details class="sec" id="r23-mcs">
+  <summary><span class="num">03</span><span class="st"><h2>Acesso da MCS</h2><small>Liberado na hora</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li>A Ana Paula pediu acesso externo para a MCS, que presta serviços contábeis ao idg há 4 anos.</li><li>Luiz Lima e Nicole confirmaram que o acesso é necessário para demonstrações financeiras, publicação no Diário Oficial, auditorias e fechamento anual, em rotinas específicas e sem perfil total.</li><li>O Carlos Felix explicou que o pedido cobre a homologação dos módulos Fiscal e Contábil em todas as filiais, com passagem depois para a produção.</li><li><strong>Decisão:</strong> o Sergio determinou a liberação imediata. A Ana Paula vai marcar reunião com Carlos Felix, Luiz Moura, Lucas, Éton e Jéssica para fechar o perfil.</li></ul></div>
+</details>
+<details class="sec" id="r23-mxm">
+  <summary><span class="num">04</span><span class="st"><h2>Saída do MXM</h2><small>30 licenças Full até 30/06/2027</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li>O Sergio lembrou a redução para 30 licenças Full, negociada por Luiz Lima e Claire.</li><li>Compromisso: desligar o MXM em até 6 meses, com o contrato até <strong>30/06/2027</strong>.</li><li>O Leandro disse que a Keycorp tem trilhas planejadas para extrair o acervo do MXM para o Protheus.</li><li><em>Obs.: as anotações automáticas citam redução de 45 para 30 licenças e custo de R$ 45 mil para R$ 10 mil. Os números do contrato estão na aba Licenças IDG.</em></li></ul></div>
+</details>
+<details class="sec" id="r23-folha">
+  <summary><span class="num">05</span><span class="st"><h2>Folha e ponto</h2><small>Riscos mitigados</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li>Os riscos da folha e do ponto foram mitigados nas reuniões de imersão de sexta-feira, com a Isabella e o Carlos Felix.</li><li>O cálculo da folha passa da MCS para o Protheus, que alimenta financeiro, contabilidade, benefícios e encargos.</li><li>O ponto está sendo ajustado por Marcos e Jonathan para gerar o arquivo no formato da Portaria 1510.</li><li>Classe de valor e fonte pagadora foram habilitadas no cadastro, para ratear o custo de cada colaborador.</li><li>O Sergio pediu que qualquer gargalo seja avisado logo, sem procurar culpados.</li></ul></div>
+</details>
+<details class="sec" id="r23-suporte">
+  <summary><span class="num">06</span><span class="st"><h2>Suporte a partir de janeiro</h2><small>Níveis 1 e 2 com a Keycorp</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li><strong>Níveis 1 e 2:</strong> Keycorp. <strong>Nível 3:</strong> Luiz Moura e a equipe da Nicole.</li><li>A Nicole pediu que mudanças de fluxo passem antes pelo Luiz Moura e pela área de processos.</li><li>O formulário de chamados está pronto; falta a Keycorp mandar o SLA e a alocação dos analistas.</li><li><strong>Presencial:</strong> terças no Museu do Amanhã e quintas na sede.</li><li><strong>São Paulo:</strong> um analista vai a São Paulo em janeiro, de preferência na 3ª semana, por causa do feriado de 20/01 no Rio.</li></ul></div>
+</details>
+<details class="sec" id="r23-marcos">
+  <summary><span class="num">07</span><span class="st"><h2>Próximos marcos</h2><small>Diretoria em 04/01, treinamento em 08/01</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li><strong>04/01, 14h30:</strong> apresentação do suporte na reunião de diretoria, no dia do go-live.</li><li><strong>08/01, 10h às 12h:</strong> treinamento dos diretores no Protheus.</li><li>A operação assistida terá relatório semanal, e o material atualizado vai para os gestores.</li><li>O grupo de transição continua às quintas, 11h.</li><li>Para o conselho, o foco será estratégico. Exemplo: o financeiro só paga com aprovação prévia.</li></ul></div>
+</details>
+<details class="sec" id="r23-ganhos">
+  <summary><span class="num">08</span><span class="st"><h2>O que muda com o Protheus</h2><small>Aprovação, orçamento e compras</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li>A Nicole lembrou que o MXM permitia lançar no contas a pagar sem aprovação prévia. No Protheus, todo pagamento exige aprovação, e o financeiro não altera títulos.</li><li>A solicitação de pagamento compromete o orçamento na hora, com anexos e saldo na linha orçamentária.</li><li>O remanejamento passa a ser feito no sistema, validado pelo gestor do centro de custo, por RI e pelo orçamento, no lugar das planilhas.</li><li>Compras fica com um número só por solicitação: passa primeiro por Suprimentos e depois pelas alçadas. A aprovação pode ser feita por e-mail, com os anexos.</li></ul></div>
+</details>
+<details class="sec" id="r23-testes">
+  <summary><span class="num">09</span><span class="st"><h2>Treinamento na homologação</h2><small>Pontos levantados</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><ul><li>A consulta de saldo orçamentário mostra valores acumulados por data de referência; foi pedida visão mensal (de/até) e filtros por projeto e fonte pagadora.</li><li>A consulta de orçamento ainda não estava liberada em produção para os solicitantes; previsão para segunda, 28/12.</li><li>Para anexar depois de gravar a solicitação, é preciso entrar em alteração. A descrição dos itens vai em maiúsculas, sem acento nem cedilha.</li><li>Os campos de quantidade, preço e observações estão espalhados na tela de solicitação.</li><li>A solicitação do Museu do Petróleo travou por falta de saldo e de conta orçamentária.</li><li>O perfil da Tati veio do MXM restrito a Smart View e relatórios de contratos.</li><li>Houve usuários bloqueados ou não autenticados (Marcela, Amarílis, Vitor), resolvidos durante a reunião.</li><li>A reunião passou das 18h30 e foi encerrada; nova rodada na segunda, 28/12, em horários separados por perfil.</li></ul></div>
+</details>
+<details class="sec" id="r23-tarefas">
+  <summary><span class="num">10</span><span class="st"><h2>Encaminhamentos</h2><small>Próximas etapas registradas</small></span><span class="plus" aria-hidden="true"></span></summary>
+  <div class="body"><div class="tbl"><table><thead><tr><th>Tarefa</th><th>Responsável</th><th>Quando</th></tr></thead><tbody><tr><td>Verificar com a Clara se o termo de confidencialidade da MCS cobre o Protheus</td><td>Sergio</td><td>A combinar</td></tr><tr><td>Enviar o material da transição a gerentes e coordenadores</td><td>Sergio</td><td>Depois da reunião</td></tr><tr><td>Informar o PCO sobre este treinamento fora da fila, com a gravação</td><td>Sergio</td><td>A combinar</td></tr><tr><td>Comunicar aos diretores a ida do analista de suporte a São Paulo</td><td>Sergio</td><td>Reunião de diretoria</td></tr><tr><td>Marcar reunião para definir e liberar os acessos da MCS</td><td>Ana Paula Maia</td><td>Segunda, 28/12, à tarde</td></tr><tr><td>Assinar a proposta da MXM (30 licenças) e devolver no e-mail</td><td>Luiz Lima</td><td>Antes de janeiro</td></tr><tr><td>Definir com o Leandro o fluxo do nível 3 e o que é presencial ou remoto</td><td>Luiz Lima</td><td>Janeiro</td></tr><tr><td>Apresentar o suporte na diretoria e comunicar a todo o idg</td><td>Antônio e Luiz Moura (delegado por Luiz Lima)</td><td>04/01, 14h30</td></tr><tr><td>Analisar o uso real das 30 licenças do MXM</td><td>Nicole</td><td>A partir de janeiro</td></tr><tr><td>Passar o bastão do suporte ao Luiz Moura (chamados críticos)</td><td>Nicole</td><td>Segunda, 28/12</td></tr><tr><td>Enviar o SLA de atendimento</td><td>Keycorp</td><td>A combinar</td></tr><tr><td>Montar equipe remota de suporte para apoiar o analista presencial</td><td>Keycorp e Carlos Felix</td><td>Segunda, 28/12</td></tr><tr><td>Separar pedido de suporte de pedido de melhoria</td><td>Keycorp, com o idg</td><td>A combinar</td></tr><tr><td>Habilitar a consulta do orçamento em produção, com período de/até</td><td>Keycorp</td><td>Segunda, 28/12</td></tr><tr><td>Incluir filtros de projeto e fonte pagadora na consulta do orçamento</td><td>Luis Henrique (Keycorp)</td><td>A combinar</td></tr><tr><td>Reordenar os campos da solicitação de compra em produção</td><td>Luis Henrique (Keycorp)</td><td>A combinar</td></tr><tr><td>Ajustar a base de produção aos apontamentos da Claire</td><td>Keycorp</td><td>Segunda, 28/12</td></tr><tr><td>Liberar à Tati a consulta geral de contratos</td><td>Luis Henrique (Keycorp)</td><td>A combinar</td></tr><tr><td>Avaliar o acesso de Amarílis e Vitor</td><td>Keycorp</td><td>Próxima semana</td></tr><tr><td>Acompanhamento assistido de Ana Paula, Tati, Marcela, Amarílis e Vitor</td><td>Keycorp</td><td>28 a 30/12</td></tr><tr><td>Formulário de justificativa de compras no sistema, com alçadas de R$ 150 mil</td><td>Keycorp</td><td>Segunda onda</td></tr><tr><td>Incluir tópicos estratégicos na apresentação ao conselho</td><td>Keycorp</td><td>A combinar</td></tr><tr><td>Providenciar as passagens do analista para São Paulo</td><td>Tati, com Claire</td><td>3ª semana de janeiro</td></tr><tr><td>Reunião sobre aprovações e orçamento com a Keycorp e a Marcela</td><td>Tati</td><td>Próxima semana</td></tr><tr><td>Alinhar com o Sergio o processo de treinamentos</td><td>Tati</td><td>A combinar</td></tr><tr><td>Reunião com o orçamento (Larissa ou Ana Helena) sobre pendências</td><td>Claire</td><td>Segunda, 28/12</td></tr><tr><td>Repor o treinamento pelo PCO para quem estava de férias (Dante, Ian e outros)</td><td><strong>Sem responsável</strong></td><td>A combinar</td></tr><tr><td>Verificar com a Larissa o centro de custo do MUP</td><td><strong>Sem responsável</strong></td><td>A combinar</td></tr><tr><td>Comunicado oficial de lançamento, com passo a passo e jornada de primeiro acesso</td><td>RH</td><td>04/01</td></tr><tr><td>Integrar as marcações do ponto (Portaria 1510)</td><td><strong>Sem responsável</strong></td><td>Depois do arquivo de Marcos e Jonathan</td></tr></tbody></table></div></div>
+</details>
+</div>
+<footer>Elaborado a partir das anotações automáticas do Gemini da reunião de 23/12/2026. Revise nomes e números antes de circular.</footer>
+</div>
+</div>
+
+<div class="meeting" id="m2112" hidden>
 <div class="wrap">
 <header>
   <span class="eyebrow">IDG · Reunião de Diretoria</span>
